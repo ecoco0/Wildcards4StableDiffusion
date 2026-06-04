@@ -1,0 +1,482 @@
+MyWildCards:
+    00_Sets:
+        IdolmasterStarlit:
+        - amami haruka, idolmaster
+        - hoshii miki, idolmaster
+        - miura azusa, short hair, idolmaster
+        - hagiwara yukiho, idolmaster 
+        - shibuya rin, idolmaster cinderella girls
+        - shimamura uzuki, idolmaster cinderella girls
+        - hisakawa hayate, idolmaster cinderella girls
+        - totoki airi, idolmaster cinderella girls
+        - kasuga mirai, medium breasts, idolmaster
+        - ibuki tsubasa, idolmaster
+        - mochizuki anna, medium breasts, idolmaster
+        - satake minako, idolmaster
+        - serizawa asahi, idolmaster
+        - komiya kaho, idolmaster
+        - oosaki amana, idolmaster
+        - suzuki hana, idolmaster
+        - arisugawa natsuha, idolmaster
+
+        LoveliveStarlit:
+        - ayase eli, lovelive
+        - sonoda umi, lovelive
+        - kousaka honoka, lovelive
+        - minami kotori, lovelive
+        - watanabe yo, love live sunshine
+        - kunikida hanamaru, love live sunshine
+        - sakurauchi riko, love live sunshine 
+        - matsuura kanan, love live sunshine
+        - takasaki yu, love live! nijigasaki high school idol club 
+        - yuki setsuna, love live! nijigasaki high school idol club
+        - asaka karin, love live! nijigasaki high school idol club
+        - miyashita ai, love live! nijigasaki high school idol club
+        
+        KyoAni3juushi:
+        - nibutani shinka, chuunibyou demo koi ga shitai
+        - sento isuzu, amagi brilliant park
+        - kawakami mai, musaigen no phantom world
+        
+        DateALive: |-
+            __MyWildCards/01_Characters/DateALive__, __MyWildCards/02_Titles/DateALive__
+        DateALive_Exp: |-
+            __MyWildCards/01_Characters/DateALive_Exp__, __MyWildCards/02_Titles/DateALive__
+        GirlsUndPanzer: |-
+            __MyWildCards/01_Characters/GirlsUndPanzer__, __MyWildCards/02_Titles/GirlsUndPanzer__
+        KyoAni3juushi: |-
+            __MyWildCards/01_Characters/KyoAni3juushi__, __MyWildCards/02_Titles/KyotoAnimation__
+        GochuumonWaUsagiDesuka?: |-
+            __MyWildCards/01_Characters/GochuumonWaUsagiDesuka?__, __MyWildCards/02_Titles/GochuumonWaUsagiDesuka?__
+        GochuumonWaUsagiDesuka?_Exp: |-
+            __MyWildCards/01_Characters/GochuumonWaUsagiDesuka?_Exp__, __MyWildCards/02_Titles/GochuumonWaUsagiDesuka?__
+        GochuumonWaUsagiDesuka?_Exp_Uniform: |-
+            __MyWildCards/01_Characters/GochuumonWaUsagiDesuka?_Exp_Uniform__, __MyWildCards/02_Titles/GochuumonWaUsagiDesuka?__
+        
+        BocchiTheRock!: |-
+             __MyWildCards/01_Characters/BocchiTheRock!__, __MyWildCards/02_Titles/BocchiTheRock!__
+        BocchiTheRock!_Exp: |-
+            __MyWildCards/01_Characters/BocchiTheRock!_Exp__, __MyWildCards/02_Titles/BocchiTheRock!__
+        BocchiTheRock!_Exp_Uniform: |-
+            __MyWildCards/01_Characters/BocchiTheRock!_Exp_Uniform__, __MyWildCards/02_Titles/BocchiTheRock!__
+        
+        StrikeTheBlood: |-
+            __MyWildCards/01_Characters/StrikeTheBlood__, __MyWildCards/02_Titles/StrikeTheBlood__
+        StrikeTheBlood_Exp: |-
+            __MyWildCards/01_Characters/StrikeTheBlood_Exp__, __MyWildCards/02_Titles/StrikeTheBlood__
+        
+        Sailormoon_uniform:
+            __MyWildCards/01_Characters/Sailormoon_uniform__, __MyWildCards/02_Titles/Sailormoon__
+        Sailormoon:
+            __MyWildCards/01_Characters/Sailormoon__, __MyWildCards/02_Titles/Sailormoon__
+        
+        Haifuri: |-
+            __MyWildCards/01_Characters/Haifuri__, __MyWildCards/02_Titles/Haifuri__
+        KantaiCollection: |-
+            __MyWildCards/01_Characters/KantaiCollection__, __MyWildCards/02_Titles/KantaiCollection__
+        ToLove-ru: |-
+            __MyWildCards/01_Characters/ToLove-ru__, __MyWildCards/02_Titles/ToLove-ru__
+        SaenaiKanojoNoSodatekata: |-
+            __MyWildCards/01_Characters/SaenaiKanojoNoSodatekata__, __MyWildCards/02_Titles/SaenaiKanojoNoSodatekata__
+
+        YahariOreNoSeishunLovecomeWaMachigatteiru: |-
+            __MyWildCards/01_Characters/YahariOreNoSeishunLovecomeWaMachigatteiru__, __MyWildCards/02_Titles/YahariOreNoSeishunLovecomeWaMachigatteiru__
+        LycorisRecoil: |-
+            __MyWildCards/01_Characters/LycorisRecoil__, __MyWildCards/02_Titles/LycorisRecoil__
+        Yuruyuri: |-
+            __MyWildCards/01_Characters/Yuruyuri__, __MyWildCards/02_Titles/Yuruyuri__
+        YuruCamp: |-
+            __MyWildCards/01_Characters/YuruCamp__, __MyWildCards/02_Titles/YuruCamp__
+        Yamanosusume: |-
+            __MyWildCards/01_Characters/Yamanosusume__, __MyWildCards/02_Titles/Yamanosusume__
+        BlueArchive: |-
+            __MyWildCards/01_Characters/BlueArchive__, __MyWildCards/02_Titles/BlueArchive__
+        Kin-iroMosaic: |-
+            __MyWildCards/01_Characters/Kin-iroMosaic__, __MyWildCards/02_Titles/Kin-iroMosaic__
+        KonoBijutsubuNiwaMondaiGaAru: |-
+            __MyWildCards/01_Characters/KonoBijutsubuNiwaMondaiGaAru__, __MyWildCards/02_Titles/KonoBijutsubuNiwaMondaiGaAru__,
+        KonoSubarashiiSekaiNiShukufukuWo!: |-
+            __MyWildCards/01_Characters/KonoSubarashiiSekaiNiShukufukuWo!__, __MyWildCards/02_Titles/KonoSubarashiiSekaiNiShukufukuWo!__
+        MahoutsukaiNoYoru: |-
+            __MyWildCards/01_Characters/MahoutsukaiNoYoru__, __MyWildCards/02_Titles/MahoutsukaiNoYoru__
+        UraraMeirochou: |-
+            __MyWildCards/01_Characters/UraraMeirochou__, __MyWildCards/02_Titles/UraraMeirochou__
+        LL_Lora:
+            Sally_bofuri:
+                sally-default, sally \(bofuri\), (pale skin,tsurime:1.5), brown eyes,  brown hair, ponytail, white ribbon, blue coat, scarf, white shirt, white gloves, blue skirt, thighhigh, <lora:sally_bofuri_IllustriousXL_epoch-000037:1.0>
+            Sally_bofuri_2:
+                sysdeep_sally, <lora:Maple and Sally - [Borifuri] - SDXL Version 1:0.8>
+
+        SS_Sonota:
+        - ellen_baker #エレン先生
+        - __MyWildCards/01_Characters/Kin-iroMosaic__,                  __MyWildCards/02_Titles/Kin-iroMosaic__
+        - __MyWildCards/01_Characters/KonoBijutsubuNiwaMondaiGaAru__,   __MyWildCards/02_Titles/KonoBijutsubuNiwaMondaiGaAru__
+        - __MyWildCards/01_Characters/MahouTsukaiNoYoru__,              __MyWildCards/02_Titles/MahouTsukaiNoYoru__
+        - __MyWildCards/01_Characters/AzurLane__,                       __MyWildCards/02_Titles/AzurLane__
+        - __MyWildCards/01_Characters/NonNonBiyori__,                   __MyWildCards/02_Titles/NonNonBiyori__
+        - __MyWildCards/01_Characters/SwordArtOnLine__,                 __MyWildCards/02_Titles/SwordArtOnLine__
+        - misaka mikoto, toaru kagaku no railgun
+        - ATRI, atri my dear moments,
+        - pastel \(twinbee\), twinbee,
+        - neptune, neptune (series),
+        - nepgear, neptune (series),
+
+    01_Characters:
+        DateALive:
+        - tobiichi origami
+        - yatogami toka
+        - takamiya mana, blue hair, yellow eyes, ponytail
+        - itsuka kotori, red hair, twintail
+        DateALive_Exp:
+        - tobiichi origami {,smile |}
+        - yatogami toka, smile
+        - takamiya mana, blue hair, yellow eyes, ponytail {,smile |}
+        - itsuka kotori, red hair, twintail, smile
+
+        GirlsUndPanzer:
+        - nishizumi miho
+        - nishizumi maho
+        - mika \(girls und panzer\)
+        - shimada arisu, brown eyes
+        - darjeeling \(girls und panzer\)
+        - kay
+
+        GochuumonWaUsagiDesuka?:
+        - teteza rize, twintail
+        - aoyama blue mountain, ponytail, medium breasts
+        - hoto cocoa
+        - kafuu chino
+        - ujimatsu chiya
+        GochuumonWaUsagiDesuka?_Exp:
+        - teteza rize, twintail, smile
+        - aoyama blue mountain, ponytail, medium breasts, smile
+        - hoto cocoa, smile
+        - kafuu chino {,smile |}
+        - ujimatsu chiya, smile
+        GochuumonWaUsagiDesuka?_Exp_Uniform:
+        - teteza rize, twintail, smile, __MyWildCards/99_Common/Cloth/Gochiusa_rabbitHouseUniform__, violet uniform
+        - aoyama blue mountain, ponytail, medium breasts, smile, __MyWildCards/99_Common/Cloth/Gochiusa_rabbitHouseUniform__, blue green uniform
+        - hoto cocoa, smile, __MyWildCards/99_Common/Cloth/Gochiusa_rabbitHouseUniform__, pink uniform
+        - kafuu chino {,smile |}, __MyWildCards/99_Common/Cloth/Gochiusa_rabbitHouseUniform__, light blue uniform
+        - ujimatsu chiya, smile, __MyWildCards/99_Common/Cloth/Gochiusa_rabbitHouseUniform__, green uniform
+
+        BocchiTheRock!:
+        - gotoh hitori
+        - ijichi nijika
+        - kita ikuyo
+        - yamada ryo
+        BocchiTheRock!_Exp:
+        - gotoh hitori {,smile |}
+        - ijichi nijika, smile
+        - kita ikuyo, smile
+        - yamada ryo {,smile |}
+        BocchiTheRock!_Exp_Uniform:
+        - gotoh hitori,  {,smile |}, pink track suit top, {skirt |}
+        - ijichi nijika, smile, school uniform
+        - kita ikuyo, smile, school uniform
+        - yamada ryo,  {,smile |}, school uniform
+
+        Haifuri:
+        - misaki akeno 
+        - wilhelmina braunschweig ingenohl friedeburg
+        - china moeka
+        - wakasa reo
+
+        KantaiCollection:
+        - prinz eugen, low twintail, blond hair
+        - shigure
+        - fubuki
+        - suzuya
+
+        ToLove-ru:
+        - kotegawa yui
+        - momo velia deviluke
+        - momioka risa
+        - sairenji haruna
+        - konjiki no yami
+
+        SaenaiKanojoNoSodatekata:
+        - katoh megumi
+        - kasumigaoka utaha
+
+        StrikeTheBlood:
+        - himeragi yukina, black hair, brown hair, brown eyes
+        - kirasaka sayaka, green eyes, ponytail
+        - akatsuki nagisa
+        - la folia rihavein
+
+        StrikeTheBlood_Exp:
+        - himeragi yukina, black hair, brown hair, brown eyes, smile
+        - kirasaka sayaka, green eyes, ponytail {,smile|}
+        - akatsuki nagisa, smile
+        - la folia rihavein, smile 
+
+        YahariOreNoSeishunLovecomeWaMachigatteiru:
+        - yuigahama yui
+        - isshiki iroha
+        - yukinoshita haruno, black hair
+        - hiratsuka shizuka
+
+        LycorisRecoil:
+        - nishikigi chisato
+        - inoue takina
+        LycorisRecoil_Exp:
+        - nishikigi chisato, smile
+        - inoue takina {,smile|}
+
+        Yuruyuri:
+        - funami yui
+        - toshinou kyoko, red ribbon
+
+        YuruCamp:
+        - shima rin
+        - kagamihara nadeshiko
+        - saitoh ena
+        - toki ayano
+
+        Yamanosusume:
+        - yukimura aoi
+        - kuraue hinata, violet eyes 
+
+        BlueArchive:
+        - sunaookami shiroko
+        - hayase yuuka
+
+        Kin-iroMosaic:
+        - kujo karen
+
+        KonoBijutsubuNiwaMondaiGaAru:
+        - usami mizuki
+
+        KonoSubarashiiSekaiNiShukufukuWo!:
+        - megumin
+        - aqua_(konosuba)
+        - darkness_(konosuba)
+
+        MahouTsukaiNoYoru:
+        - aozaki aoko, long hair, dark brown hair
+        
+        UraraMeirochou:
+        - chiya
+        - tatsumi kon
+
+        FateGrandOrder:
+        - mash kyrielight
+        - scathach_(fate)
+        - fujimaru ritsuka (female) (fate)
+
+        VividredOperation:
+        - isshiki akane
+        - futaba aoi
+        - shinomiya himawari
+
+        LyricalNanoha:
+        - takamachi nanoha
+        - fate testarossa
+
+        StrikeWitches:
+        - erica hartman
+        - miyafuji yoshika
+        - charlotte yaegar
+        - gertrude barkhorn
+
+        SwordArtOnLine:
+        - asuna (sao)
+        - Yuuki Asuna
+        - Sinon
+
+        NonNonBiyori:
+        - Ichijo Hotaru
+        - miyauchi hikage
+
+        AzurLane:
+        - Baltimore
+
+        ToaruKagakuNoRailgun:
+        - misaka mikoto
+        - saten ruiko
+        - shokuhou misaki
+
+        BrendS:
+        - hinata kaho
+        BrendS_uniform:
+        - hinata kaho, stile uniform
+
+        InfiniteStratos:
+        - charlotte dunois
+        - shinonono houki
+
+        Sailormoon:
+        - aino minako
+        - mizuno ami
+        - hino rei
+        - tomoe hotaru
+        - kino makoto
+
+        Sailormoon_uniform:
+        - aino minako, sailor venus
+        - mizuno ami, sailor mercury
+        - hino rei, sailor mars
+        - tomoe hotaru, sailor saturn
+        - kino makoto,sailor jupiter
+
+        K-on:
+        - hirasawa yui
+        - nakano azusa
+
+        YukiYunaWaYuushaDearu:
+        - yuki yuna
+        - togo mimori
+
+        Yotsubato!:
+        - ayase ena
+        - ayase fuuka
+        - ayase asagi
+        - hayasaka miura
+        Stratos_4:
+        - honjo mikaze
+
+        HonkaiStarrail:
+        - topaz,
+
+        Saki:
+        - miyanaga saki
+        - haramura nodoka
+        - takakamo shizuno
+        - atarashi ako
+        - matsumi kuro
+        - sagimori arata
+        - shimizudani ryuuka
+        - onjouji toki
+        - miyanaga teru
+        - amae koromo
+        - ryuumonbuchi touka
+
+    02_Titles:
+        Idolmaster_classic:
+            idolmaster
+        IdolmasterCinderellaGirls:
+            idolmaster Cinderella girls
+        IdolmasterMillionLives:
+            idolmaster
+        IdolmasterShynyColors:
+            idolmaster
+        LoveLive:
+            lovelive
+        LoveLiveSunshine:
+            love live sunshine
+        LoveLive!NijigasakiHighSchoolIdolClub:
+            love live! nijigasaki high school idol club
+        ToLove-ru:
+            tolove-ru
+        SaenaiKanojoNoSodatekata:
+            saenai kanojo no sodatekata
+        Yuruyuri:
+            yuruyuri
+        DateALive:
+            date a live
+        GirlsUndPanzer:
+            girls und panzer
+        LycorisRecoil:
+            lycoris recoil
+        Kin-iroMosaic:
+            kin-iro mosaic
+        KyotoAnimation:
+            kyoto animation
+        GochuumonWaUsagiDesuka?:
+            gochuumon wa usagi desuka?
+        YahariOreNoSeishunLovecomeWaMachigatteiru:
+            yahari ore no seishun lovecome wa machigatteiru
+        BocchiTheRock!:
+            bocchi the rock!
+        KantaiCollection:
+            kantai collection
+        Yamanosusume:
+            yamanosusume
+        BlueArchive:
+            blue archive
+        YuruCamp:
+            yuru camp
+        FateGrandOrder:
+            fate grand order
+        Sailormoon:
+            bishoujo senshi sailormoon
+        LyricalNanoha:
+            lyrical nanoha
+        StrikeTheBlood:
+            strike the blood
+        MaiHime:
+            mai hime
+        AzurLane:
+            azur lane
+        Haifuri:
+            high school fleet
+        KonoBijutsubuNiwaMondaiGaAru:
+            kono bijutsubu niwa mondai ga aru!
+        KonoSubarashiiSekaiNiShukufukuWo!:
+            kono subarashii sekai ni shukufuku wo!
+        MahouTsukaiNoYoru:
+            mahou tsukai no yoru
+        UraraMeirochou:
+            urara meirochou
+        NonNonBiyori:
+            non non biyori
+        VividredOperation:
+            vividred operation
+        ToaruKagakuNoRailgun:
+            toaru kagaku no railgun
+        SwordArtOnLine:
+            sword art online
+        BrendS:
+            Brend S
+        StrikeWitches:
+            strike witches
+        InfiniteStratos:
+            infinite stratos
+        K-on:
+            K-on
+        YukiYunaWaYuushaDearu:
+            yuki yuna wa yuusha dearu
+        Yotsubato!:
+            yotsubato
+        Stratos_4:
+            stratos 4
+        Saki:
+            saki (manga)
+        HonkaiStarrail:
+             honkai starrail
+
+    03_Artists:
+        yamauchi noriyasu: #山内則康
+            artist:yamauchi noriyasu
+
+        morikura en: #森倉円
+            artist:morikura en
+
+        ShigureUi: #しぐれうい
+            artist:shigure ui
+
+        Koi: #koi (koiさん) ごちうさの作者
+            artist:koi (koisan)
+
+        Min-Naraken: #min-naraken
+            artist:min-naraken
+
+        Tsunako: #つなこ
+            artist:tsunako
+
+        Tsukako: #つかこ
+            artist:akina tsukako
+
+        TakayaKi: #たかやki
+            artist:takayaki
+
+        Imigimuru: #いみぎむる
+            artist:imigimuru
+        
+        MishimaKurone: #三嶋くろね
+            artist:mishima kurone
+
+        TakeuchiTakashi: #竹内崇(TypeMoonのキャラデザ)
+            artist:takeuchi takashi
+

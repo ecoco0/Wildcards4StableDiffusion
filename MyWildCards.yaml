@@ -1,584 +1,97 @@
 MyWildCards:
-    00_Sets:
-        IdolmasterStarlit: |-
-            1girl, __MyWildCards/01_Characters/IdolmasterStarlit__, __MyWildCards/02_Titles/IdolmasterStarlit__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        LoveliveStarlit: |-
-            1girl, __MyWildCards/01_Characters/LoveliveStarlit__, __MyWildCards/02_Titles/LoveliveStarlit__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        DateALive: |-
-            1girl, __MyWildCards/01_Characters/DateALive__, __MyWildCards/02_Titles/DateALive__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        DateALive_Exp: |-
-            1girl, __MyWildCards/01_Characters/DateALive_Exp__, __MyWildCards/02_Titles/DateALive__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        GirlsUndPanzer: |-
-            1girl, __MyWildCards/01_Characters/GirlsUndPanzer__, __MyWildCards/02_Titles/GirlsUndPanzer__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        KyoAni3juushi: |-
-            1girl, __MyWildCards/01_Characters/KyoAni3juushi__, __MyWildCards/02_Titles/KyotoAnimation__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        GochuumonWaUsagiDesuka: |-
-            1girl, __MyWildCards/01_Characters/GochuumonWaUsagiDesuka__, __MyWildCards/02_Titles/GochuumonWaUsagiDesuka__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        GochuumonWaUsagiDesuka_Exp: |-
-            1girl, __MyWildCards/01_Characters/GochuumonWaUsagiDesuka_Exp__, __MyWildCards/02_Titles/GochuumonWaUsagiDesuka__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        BocchiTheRock: |-
-            1girl, __MyWildCards/01_Characters/BocchiTheRock__, __MyWildCards/02_Titles/BocchiTheRock__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        BocchiTheRock_Exp: |-
-            1girl, __MyWildCards/01_Characters/BocchiTheRock_Exp__, __MyWildCards/02_Titles/BocchiTheRock__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        BocchiTheRock_Exp_Uniform: |-
-            1girl, __MyWildCards/01_Characters/BocchiTheRock_Exp_Uniform__, __MyWildCards/02_Titles/BocchiTheRock__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        Haifuri: |-
-            1girl, __MyWildCards/01_Characters/Haifuri__, __MyWildCards/02_Titles/Haifuri__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        KantaiCollection: |-
-            1girl, __MyWildCards/01_Characters/KantaiCollection__, __MyWildCards/02_Titles/KantaiCollection__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        ToLove-ru: |-
-            1girl, __MyWildCards/01_Characters/ToLove-ru__, __MyWildCards/02_Titles/ToLove-ru__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        SaenaiKanojoNoSodatekata: |-
-            1girl, __MyWildCards/01_Characters/SaenaiKanojoNoSodatekata__, __MyWildCards/02_Titles/SaenaiKanojoNoSodatekata__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        StrikeTheBlood: |-
-            1girl, __MyWildCards/01_Characters/StrikeTheBlood__, __MyWildCards/02_Titles/StrikeTheBlood__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        StrikeTheBlood_Exp: |-
-            1girl, __MyWildCards/01_Characters/StrikeTheBlood_Exp__, __MyWildCards/02_Titles/StrikeTheBlood__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        YahariOreNoSeishunLovecomeWaMachigatteiru: |-
-            1girl, __MyWildCards/01_Characters/YahariOreNoSeishunLovecomeWaMachigatteiru__, __MyWildCards/02_Titles/YahariOreNoSeishunLovecomeWaMachigatteiru__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        LycorisRecoil: |-
-            1girl, __MyWildCards/01_Characters/LycorisRecoil__, __MyWildCards/02_Titles/LycorisRecoil__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        Yuruyuri: |-
-            1girl, __MyWildCards/01_Characters/Yuruyuri__, __MyWildCards/02_Titles/Yuruyuri__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        YuruCamp: |-
-            1girl, __MyWildCards/01_Characters/YuruCamp__, __MyWildCards/02_Titles/YuruCamp__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        Yamanosusume: |-
-            1girl, __MyWildCards/01_Characters/Yamanosusume__, __MyWildCards/02_Titles/Yamanosusume__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        BlueArchive: |-
-            1girl, __MyWildCards/01_Characters/BlueArchive__, __MyWildCards/02_Titles/BlueArchive__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        Kin-iroMosaic: |-
-            1girl, __MyWildCards/01_Characters/Kin-iroMosaic__, __MyWildCards/02_Titles/Kin-iroMosaic__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        KonoBijutsubuNiwaMondaiGaAru: |-
-            1girl, __MyWildCards/01_Characters/KonoBijutsubuNiwaMondaiGaAru__, __MyWildCards/02_Titles/KonoBijutsubuNiwaMondaiGaAru__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        KonoSubarashiiSekaiNiShukufukuWo!: |-
-            1girl, __MyWildCards/01_Characters/KonoSubarashiiSekaiNiShukufukuWo!__, __MyWildCards/02_Titles/KonoSubarashiiSekaiNiShukufukuWo!__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        MahoutsukaiNoYoru: |-
-            1girl, __MyWildCards/01_Characters/MahoutsukaiNoYoru__, __MyWildCards/02_Titles/MahoutsukaiNoYoru__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        UraraMeirochou: |-
-            1girl, __MyWildCards/01_Characters/UraraMeirochou__, __MyWildCards/02_Titles/UraraMeirochou__,
-            BREAK
-            __MyWildCards/04_Qualities__,
-        ZZ_Sonota:
-        - ellen_baker #エレン先生
-        - __MyWildCards/01_Characters/Kin-iroMosaic__,                  __MyWildCards/02_Titles/Kin-iroMosaic__
-        - __MyWildCards/01_Characters/KonoBijutsubuNiwaMondaiGaAru__,   __MyWildCards/02_Titles/KonoBijutsubuNiwaMondaiGaAru__
-        - __MyWildCards/01_Characters/MahouTsukaiNoYoru__,              __MyWildCards/02_Titles/MahouTsukaiNoYoru__
-        - __MyWildCards/01_Characters/AzurLane__,                       __MyWildCards/02_Titles/AzurLane__
-        - __MyWildCards/01_Characters/NonNonBiyori__,                   __MyWildCards/02_Titles/NonNonBiyori__
-        - __MyWildCards/01_Characters/SwordArtOnLine__,                 __MyWildCards/02_Titles/SwordArtOnLine__
-        - misaka mikoto, toaru kagaku no railgun
-        - ATRI, atri my dear moments,
-
-    01_Characters:
-        IdolmasterStarlit:
-        - amami haruka, idolmaster
-        - hoshii miki, idolmaster
-        - miura azusa, short hair, idolmaster
-        - hagiwara yukiho, idolmaster 
-        - shibuya rin, idolmaster cinderella girls
-        - shimamura uzuki, idolmaster cinderella girls
-        - hisakawa hayate, idolmaster cinderella girls
-        - totoki airi, idolmaster cinderella girls
-        - kasuga mirai, medium breasts, idolmaster
-        - ibuki tsubasa, idolmaster
-        - mochizuki anna, medium breasts, idolmaster
-        - satake minako, idolmaster
-        - serizawa asahi, idolmaster
-        - komiya kaho, idolmaster
-        - oosaki amana, idolmaster
-        - suzuki hana, idolmaster
-        - arisugawa natsuha, idolmaster
-
-        LoveliveStarlit:
-        - ayase eli, lovelive
-        - sonoda umi, lovelive
-        - kousaka honoka, lovelive
-        - minami kotori, lovelive
-        - watanabe yo, love live sunshine
-        - kunikida hanamaru, love live sunshine
-        - sakurauchi riko, love live sunshine 
-        - matsuura kanan, love live sunshine
-        - takasaki yu, love live! nijigasaki high school idol club 
-        - yuki setsuna, love live! nijigasaki high school idol club
-        - asaka karin, love live! nijigasaki high school idol club
-        - miyashita ai, love live! nijigasaki high school idol club
-
-        DateALive:
-        - tobiichi origami
-        - yatogami toka
-        - takamiya mana, marine blue hair, yellow eyes, ponytail
-        - itsuka kotori, red hair, twintail
-        DateALive_Exp:
-        - tobiichi origami {,smile |}
-        - yatogami toka, smile
-        - takamiya mana, marine blue hair, yellow eyes, ponytail {,smile |}
-        - itsuka kotori, red hair, twintail, smile
-
-        GirlsUndPanzer:
-        - nishizumi miho
-        - nishizumi maho
-        - mika
-        - shimada arisu, brown eyes
-        - darjeeling
-        - kay
-
-        KyoAni3juushi:
-        - nibutani shinka, chuunibyou demo koi ga shitai
-        - sento isuzu, amagi brilliant park
-        - kawakami mai, musaigen no phantom world
-
-        GochuumonWaUsagiDesuka:
-        - teteza rize, twintail
-        - aoyama blue mountain, ponytail, medium breasts
-        - hoto cocoa
-        - kafuu chino
-        - ujimatsu chiya 
-        GochuumonWaUsagiDesuka_Exp:
-        - teteza rize, twintail, smile
-        - aoyama blue mountain, ponytail, medium breasts, smile
-        - hoto cocoa, smile
-        - kafuu chino {,smile |}
-        - ujimatsu chiya, smile
-
-        BocchiTheRock!:
-        - gotoh hitori
-        - ijichi nijika
-        - kita ikuyo
-        - yamada ryo
-        BocchiTheRock!_Exp:
-        - gotoh hitori {,smile |}
-        - ijichi nijika, smile
-        - kita ikuyo, smile
-        - yamada ryo {,smile |}
-        BocchiTheRock!_Exp_Uniform:
-        - gotoh hitori,  {,smile |}, track suit top
-        - ijichi nijika, smile, school uniform
-        - kita ikuyo, smile, school uniform
-        - yamada ryo,  {,smile |}, school uniform
-
-        Haifuri:
-        - misaki akeno 
-        - wilhelmina braunschweig ingenohl friedeburg
-        - china moeka
-        - wakasa reo
-
-        KantaiCollection:
-        - prinz eugen, low twintail, blond hair
-        - shigure
-        - fubuki
-        - suzuya
-
-        ToLove-ru:
-        - kotegawa yui
-        - momo velia deviluke
-        - momioka risa
-        - sairenji haruna
-        - konjiki no yami
-
-        SaenaiKanojoNoSodatekata:
-        - katoh megumi
-        - kasumigaoka utaha
-
-        StrikeTheBlood:
-        - himeragi yukina, black hair, brown hair, brown eyes
-        - kirasaka sayaka, green eyes, ponytail
-        - akatsuki nagisa
-        - la folia rihavein
-
-        StrikeTheBlood_Exp:
-        - himeragi yukina, black hair, brown hair, brown eyes, smile
-        - kirasaka sayaka, green eyes, ponytail {,smile|}
-        - akatsuki nagisa, smile
-        - la folia rihavein, smile 
-
-        YahariOreNoSeishunLovecomeWaMachigatteiru:
-        - yuigahama yui
-        - isshiki iroha
-        - yukinoshita haruno, black hair
-        - hiratsuka shizuka
-
-        LycorisRecoil:
-        - nishikigi chisato
-        - inoue takina
-        LycorisRecoil_Exp:
-        - nishikigi chisato, smile
-        - inoue takina {,smile|}
-
-        Yuruyuri:
-        - funami yui
-        - toshinou kyoko, red ribbon
-
-        YuruCamp:
-        - shima rin
-        - kagamihara nadeshiko
-        - saitoh ena
-        - toki ayano
-
-        Yamanosusume:
-        - yukimura aoi
-        - kuraue hinata, violet eyes 
-
-        BlueArchive:
-        - sunaookami shiroko
-        - hayase yuuka
-
-        Kin-iroMosaic:
-        - kujo karen
-
-        KonoBijutsubuNiwaMondaiGaAru:
-        - usami mizuki
-
-        KonoSubarashiiSekaiNiShukufukuWo!:
-        - megumin
-        - aqua_(konosuba)
-        - darkness_(konosuba)
-
-        MahouTsukaiNoYoru:
-        - aozaki aoko, long hair, dark brown hair
-        
-        UraraMeirochou:
-        - chiya
-        - tatsumi kon
-
-        FateGrandOrder:
-        - mash kyrielight
-        - scathach_(fate)
-        - fujimaru ritsuka (female) (fate)
-
-        VividredOperation:
-        - isshiki akane
-        - futaba aoi
-        - shinomiya himawari
-
-        LyricalNanoha:
-        - takamachi nanoha
-        - fate testarossa
-
-        StrikeWitches:
-        - erica hartman
-        - miyafuji yoshika
-        - charlotte yaegar
-        - gertrude barkhorn
-
-        SwordArtOnLine:
-        - asuna (sao)
-        - Yuuki Asuna
-        - Sinon
-
-        NonNonBiyori:
-        - Ichijo Hotaru
-        - miyauchi hikage
-
-        AzurLane:
-        - Baltimore
-
-        ToaruKagakuNoRailgun:
-        - misaka mikoto
-        - saten ruiko
-        - shokuhou misaki
-
-        BrendS:
-        - hinata kaho
-        BrendS_uniform:
-        - hinata kaho, stile uniform
-
-        InfiniteStratos:
-        - charlotte dunois
-        - shinonono houki
-
-        Sailormoon:
-        - aino minako
-        - mizuno ami
-        - hino rei
-        - tomoe hotaru
-        - kino makoto
-
-        K-on:
-        - hirasawa yui
-        - nakano azusa
-
-        YukiYunaWaYuushaDearu:
-        - yuki yuna
-        - togo mimori
-
-        Yotsubato!:
-        - ayase ena
-        - ayase fuuka
-        - ayase asagi
-        - hayasaka miura
-        Stratos_4:
-        - honjo mikaze
-
-        Saki:
-        - miyanaga saki
-        - haramura nodoka
-        - takakamo shizuno
-        - atarashi ako
-        - matsumi kuro
-        - sagimori arata
-        - shimizudani ryuuka
-        - onjouji toki
-        - miyanaga teru
-        - amae koromo
-        - ryuumonbuchi touka
-
-    02_Titles:
-        Idolmaster_classic:
-            idolmaster
-        IdolmasterCinderellaGirls:
-            idolmaster Cinderella girls
-        IdolmasterMillionLives:
-            idolmaster
-        IdolmasterShynyColors:
-            idolmaster
-        LoveLive:
-            lovelive
-        LoveLiveSunshine:
-            love live sunshine
-        LoveLive!NijigasakiHighSchoolIdolClub:
-            love live! nijigasaki high school idol club
-        ToLove-ru:
-            tolove-ru
-        SaenaiKanojoNoSodatekata:
-            saenai kanojo no sodatekata
-        Yuruyuri:
-            yuruyuri
-        DateALive:
-            date a live
-        GirlsUndPanzer:
-            girls und panzer
-        LycorisRecoil:
-            lycoris recoil
-        Kin-iroMosaic:
-            kin-iro mosaic
-        KyotoAnimation:
-            kyoto animation
-        GochuumonWaUsagiDesuka?:
-            gochuumon wa usagi desuka?
-        YahariOreNoSeishunLovecomeWaMachigatteiru:
-            yahari ore no seishun lovecome wa machigatteiru
-        BocchiTheRock!:
-            bocchi the rock!
-        KantaiCollection:
-            kantai collection
-        Yamanosusume:
-            yamanosusume
-        BlueArchive:
-            blue archive
-        YuruCamp:
-            yuru camp
-        FateGrandOrder:
-            fate grand order
-        Sailormoon:
-            bishoujo senshi sailormoon
-        LyricalNanoha:
-            lyrical nanoha
-        StrikeTheBlood:
-            strike the blood
-        MaiHime:
-            mai hime
-        AzurLane:
-            azur lane
-        Haifuri:
-            high school fleet
-        KonoBijutsubuNiwaMondaiGaAru:
-            kono bijutsubu niwa mondai ga aru!
-        KonoSubarashiiSekaiNiShukufukuWo!:
-            kono subarashii sekai ni shukufuku wo!
-        MahouTsukaiNoYoru:
-            mahou tsukai no yoru
-        UraraMeirochou:
-            urara meirochou
-        NonNonBiyori:
-            non non biyori
-        VividredOperation:
-            vividred operation
-        ToaruKagakuNoRailgun:
-            toaru kagaku no railgun
-        SwordArtOnLine:
-            sword art online
-        BrendS:
-            Brend S
-        StrikeWitches:
-            strike witches
-        InfiniteStratos:
-            infinite stratos
-        K-on:
-            K-on
-        YukiYunaWaYuushaDearu:
-            yuki yuna wa yuusha dearu
-        Yotsubato!:
-            yotsubato
-        Stratos_4:
-            stratos 4
-        Saki:
-            saki (manga)
-
-    03_Artists:
-        yamauchi noriyasu: #山内則康
-            artist:yamauchi noriyasu
-
-        morikura en: #森倉円
-            artist:morikura en
-
-        ShigureUi: #しぐれうい
-            artist:shigure ui
-
-        Koi: #koi (koiさん) ごちうさの作者
-            artist:koi \(koisan\)
-
-        Min-Naraken: #min-naraken
-            artist:min-naraken
-
-        Tsunako: #つなこ
-            artist:tsunako
-
-        Tsukako: #つかこ
-            artist:akina tsukako
-
-        TakayaKi: #たかやki
-            artist:takayaki
-
-        Imigimuru: #いみぎむる
-            artist:imigimuru
-        
-        MishimaKurone: #三嶋くろね
-            artist:mishima kurone
-
-        TakeuchiTakashi: #竹内崇(TypeMoonのキャラデザ)
-            artist:takeuchi takashi
-
-    04_Qualities:
-        Prompt:
-            masterpiece, best_quality
-        CopyCatIllustrious:
-            Prompt:
-                masterpiece, best_quality
+    PP_Parts:
+        Pussy:
+            YoungPussy:
+                Prompt:
+                    pussy, puffy pussy, young pussy, {spread pussy,|} spread vulva, spread labia, spread labia majora,  spread labia minora, pussy juice, labia majora, labia minora, puffy labia, erected clitoris, urethral meatus, vagina, anus, anus slit
+                NegativePrompt:
+                    (pubic hair,cervix:1.6)
+            UsedMaturePussy:        
+                Prompt:
+                    pussy, spread pussy, pussy juice, labia majora, labia minora, puffy labia, clitoral hood, clitoris, erect clitoris, urethral meatus, vagina, intravaginal, cervix, anus, anus slit
+                NegativePrompt:
+                    (pubic hair:1.6)
+        FemaleEjaculation: #温泉以外では綺麗に出ない
+            Prompt: |- 
+                female ejaculation, female ejaculation from upper pussy, female ejaculation from urinary meatus, female ejaculation from under clitoris
             NegativePrompt:
-                pubic hair
-            NegativePrompt_Pussy:
-                (pubic hair, object_insertion, object inserting in pussy, object with pussy, object near pussy, object sticking with pussy:2.0), bar censor
-   
-    05_Censor:
-        NSFW:
-            nsfw, explicit, uncensored
-        Sensitive:
-            sensitive, uncensored 
-        Safe:
-            safe, uncensored
+                (pubic hair, cervix:1.6)
+    SS_Sex:
+        TaimenZai: |-
+            (completely naked girl, hug, breast press,leg lock:1.5), naughty face girl,
+            BREAK
+            (orgasm girl, trembling girl, heavy breathing girl:1.5), smile,
+            BREAK
+            1boy,(faceless boy, clothed boy, sitting boy, white shirt boy:1.5), implied sex,implied ejaculation,
+            BREAK
+            (dutch angle:1.5),
 
     TT_Templates:
         00_PonDashi:
             Safe:
                 Prompt: |-
+                    1girl, __MyWildCards/00_Sets/KantaiCollection__,
+                    BRAEK
                     __MyWildCards/05_Censor/Safe__,
                     BREAK
-                    __MyWildCards/ZZ_Common/CameraAngles__, 
+                    __MyWildCards/99_Common/CameraAngles__, 
                     BREAK
-                    __MyWildCards/ZZ_Common/Locations__, {0.9::__MyWildCards/ZZ_Common/LocationModifier__,|0.1::},
+                    __MyWildCards/99_Common/Locations__, {0.9::__MyWildCards/99_Common/LocationModifier__,|0.1::},
                     BREAK
-                    {0.9::__MyWildCards/ZZ_Common/Outlines__,|0.1::}
+                    __MyWildCards/99_Common/Clothing__, {0.9::__MyWildCards/99_Common/CharacterStyleDestabilizer__,|0.1::},
                     BREAK
-                    __MyWildCards/ZZ_Common/Expressions/Female__, 
+                    {0.9::__MyWildCards/99_Common/Outlines__,|0.1::}
                     BREAK
-                    __MyWildCards/ZZ_Common/Poses/Lower__, __MyWildCards/ZZ_Common/Poses/Upper__, 
+                    __MyWildCards/99_Common/Expressions/Female__, 
+                    BREAK
+                    __MyWildCards/99_Common/Poses/Female/Lower__, __MyWildCards/99_Common/Poses/Females/Upper__, 
+                    BREAK
+                    masterpiece, best_quality,
             chakui:
                 Prompt: |-
                     __MyWildCards/05_Censor/Sensitive__,
                     BREAK
-                    __MyWildCards/ZZ_Common/CameraAngles__, 
+                    __MyWildCards/99_Common/CameraAngles__, 
                     BREAK
-                    __MyWildCards/ZZ_Common/Locations__, {0.9::__MyWildCards/ZZ_Common/LocationModifier__,|0.1::},
+                    __MyWildCards/99_Common/Locations__, {0.9::__MyWildCards/99_Common/LocationModifier__,|0.1::},
                     BREAK
-                    {0.9::__MyWildCards/ZZ_Common/Outlines__,|0.1::}
+                    __MyWildCards/99_Common/Clothing__, {0.9::__MyWildCards/99_Common/CharacterStyleDestabilizer__,|0.1::},
                     BREAK
-                    __MyWildCards/ZZ_Common/Expressions/Female__, 
+                    {0.9::__MyWildCards/99_Common/Outlines__,|0.1::}
                     BREAK
-                    __MyWildCards/ZZ_Common/Poses/Lower__, __MyWildCards/ZZ_Common/Poses/Upper__, 
+                    __MyWildCards/99_Common/Expressions/Female__, 
+                    BREAK
+                    __MyWildCards/99_Common/Poses/Female/Lower__, __MyWildCards/99_Common/Poses/Females/Upper__, 
                     BREAK
                     smile, white pantie, 
             zenra:
                 Prompt: |-
                     __MyWildCards/05_Censor/NSFW__,
                     BREAK
-                    __MyWildCards/ZZ_Common/CameraAngles__, 
+                    __MyWildCards/99_Common/CameraAngles__, 
                     BREAK
-                    __MyWildCards/ZZ_Common/Locations__, {0.9::__MyWildCards/ZZ_Common/LocationModifier__,|0.1::},
+                    __MyWildCards/99_Common/Locations__, {0.9::__MyWildCards/99_Common/LocationModifier__,|0.1::},
                     BREAK
-                    {0.9::__MyWildCards/ZZ_Common/Outlines__,|0.1::}
+                    {0.9::__MyWildCards/99_Common/Outlines__,|0.1::}
                     BREAK
-                    __MyWildCards/ZZ_Common/Expressions/Female__, 
+                    __MyWildCards/99_Common/Expressions/Female__, 
                     BREAK
-                    __MyWildCards/ZZ_Common/Poses/Lower__, __MyWildCards/ZZ_Common/Poses/Upper__, 
+                    __MyWildCards/99_Common/Poses/Female/Lower__, __MyWildCards/99_Common/Poses/Females/Upper__, 
                     BREAK
-                    completely naked, pussy, {smile | __MyWildCards/ZZ_Common/Expressions/Light__}, __DiamondCommon/Fem/DPACharTesterNoClothing__,
+                    completely naked, pussy, {smile | __MyWildCards/99_Common/Expressions/Light__}, __DiamondCommon/Fem/DPACharTesterNoClothing__,
         01_YubiyubiHiraki:
             Chakui:
                 Prompt: |-
-                    white bed, (feet on bed:2.0), {sleeping | smile, __MyWildCards/ZZ_Common/Expressions/Light__}, {relaxed, | blush, ecstasy, orgasm, embarrassed, tears, trembling}, {spoken heart, |},
+                    white bed, (feet on bed:2.0), {sleeping | smile, __MyWildCards/99_Common/Expressions/Light__}, {relaxed, | blush, ecstasy, orgasm, embarrassed, tears, trembling}, {spoken heart, |},
                     BREAK
                     uniform, (socks:2.0),
                     BREAK
                     no panties, lying down, arched back, (slightly bowlegged:1.4),  dynamic angle,
                     BREAK
-                    pussy, young pussy, tight pussy, minor labia, clitoral hood, clitoris, erect clitoris, urethral meatus, vagina, tight vagina, pussy juice, (slightly spreading pussy, masturbation:1.4),
+                    (__MyWildCards/PP_Parts/Pussy/YoungPussy/Prompt__, slightly spreading pussy, masturbation:1.5),
             Zenra:
                 Prompt: |-
-                    white bed, (feet on bed:2.0), {sleeping | smile, __MyWildCards/ZZ_Common/Expressions/Light__}, {relaxed, | blush, ecstasy, orgasm, embarrassed, tears, trembling}, {spoken heart, |},
+                    white bed, (feet on bed:2.0), {sleeping | smile, __MyWildCards/99_Common/Expressions/Light__}, {relaxed, | blush, ecstasy, orgasm, embarrassed, tears, trembling}, {spoken heart, |},
                     BREAK
                     (completely naked:1.5), (socks:2.0),
                     BREAK
@@ -589,9 +102,14 @@ MyWildCards:
                     pussy, young pussy, tight pussy, minor labia, clitoral hood, clitoris, erect clitoris, urethral meatus, vagina, tight vagina, pussy juice, (slightly spreading pussy, masturbation:1.4),
             Yuwaku_in_school:
                 Prompt: |-
-                    school uniform, white lace panties, panties around one leg,
-                    on desk, m legs, spreading own pussy,
+                    school uniform, white lace panties, panties around one leg, socks, shoes,
+                    BREAK
+                    on desk, {m legs | knee up}, 
+                    BREAK
+                    pussy, spreading own pussy, young pussy, tight pussy, minor labia, clitoral hood, clitoris, erect clitoris, urethral meatus, vagina, tight vagina, pussy juice, 
                     naughty face, aroused, heavy breathing, looking at viewer, head tilt
+                    BREAK
+                    __MyWildCards/PP_Parts/FemaleEjaculation/Prompt__,
             KenkoShindan_gown:
                 Prompt: |-
                     in school,
@@ -614,6 +132,8 @@ MyWildCards:
                     pussy, young pussy, naturally spread pussy, pussy juice, labia majora, labia minora, clitoral hood, clitoris, erect clitoris, urinary meatus, vagina, Intravaginal, cervix, perineum, anus, anus slit,
                     BREAK
                     perspired, sweat, glistening, wet skin, {squatting, slightly knees together, leaning forward | sitting on ground, {right | left} knee up, leaning forward}, from {under pussy | front of pussy}, show off nipples, show off pussy,
+                    BREAK
+                    {__MyWildCards/PP_Parts/FemaleEjaculation/Prompt__|},
             Pon:
                 Prompt: |-
                     night, onsen, steam, vapor, nature, wind,
@@ -622,15 +142,17 @@ MyWildCards:
                     BREAK
                     (pussy, young pussy, naturally spread pussy, pussy juice, labia majora, labia minora, clitoral hood, clitoris, erect clitoris, urinary meatus, vagina, anus, anus slit:1.5),
                     BREAK
-                    __MyWildCards/ZZ_Common/CameraAngles__, 
+                    __MyWildCards/99_Common/CameraAngles__, 
                     BREAK
-                    {0.9::__MyWildCards/ZZ_Common/Outlines__,|0.1::}
+                    {0.9::__MyWildCards/99_Common/Outlines__,|0.1::}
                     BREAK
-                    __MyWildCards/ZZ_Common/Expressions/Female__, smile, happy,
+                    __MyWildCards/99_Common/Expressions/Female__, smile, happy,
                     BREAK
-                    __MyWildCards/ZZ_Common/Poses/Female/Lower__, __MyWildCards/ZZ_Common/Poses/Female/Upper__ ,
+                    __MyWildCards/99_Common/Poses/Female/Lower__, __MyWildCards/99_Common/Poses/Female/Upper__ ,
                     BREAK
                     perspired, sweat, glistening, wet skin, from {under pussy | front of pussy}, (show off nipples, show off pussy:1.5),
+                    BREAK
+                    {__MyWildCards/PP_Parts/FemaleEjaculation/Prompt__|},
             NegativePrompt:
                 pubic hair
             ADetailerPrompt:
@@ -642,44 +164,56 @@ MyWildCards:
                 Prompt: |- #表情(smile等無)
                     night, ruins, wilderness, desert, wasteland, heath, barren, wild land, sand, gravels, rocks, rock mountain, wind,
                     BREAK
+                    embarrassed, smile, happy,
+                    BREAK
                     completely naked, completely erected nipples, sneaker, socks, wet inner thighs, slim, slim legs,
                     BREAK
-                    (pussy, pussy juice, minor labia, clitoral hood, clitoris, erect clitoris, urethral meatus, vagina, anus, anus slit:1.5),
+                    __MyWildCards/99_Common/Skins/White__,
+                    BREAK
+                    (pussy, young pussy, pussy juice, labia majora, labia minora, puffy labia, erected clitoris, urethral meatus, vagina, anus, anus slit:1.5),
                     BREAK
                     (perspired, sweat, tired, wet skin, oily skin, very dirty skin, various color paint on skin:1.4), (slightly wound, abrasion, scratches, grazed skin, bruise, cuts:1.0),
                     BREAK
-                    sitting on ground, leaning backward, bowlegged pose, knee up, relaxed, show off pussy, looking at viewer, from under crotch,
-            pon: 
+                    sitting on ground, leaning backward, bowlegged pose, knee up, relaxed, show off pussy, looking at viewer, from under crotch,            pon: 
+                    BREAK
+                    {__MyWildCards/PP_Parts/FemaleEjaculation/Prompt__|},
+            pon:
                 Prompt: |-
                     night, ruins, wilderness, desert, wasteland, heath, barren, wild land, sand, gravels, rocks, rock mountain, wind,
                     BREAK
-                    completely naked, completely erected nipples, sneaker, socks, wet inner thighs, slim, slim legs,
+                    completely naked, __MyWildCards/99_Common/Skins/White__, completely erected nipples, sneaker, socks, wet inner thighs, slim, slim legs,
                     BREAK
-                    (pussy, pussy juice, minor labia, clitoral hood, clitoris, erect clitoris, urethral meatus, vagina, anus, anus slit:1.5), show off pussy, show off nipples,
+                    (__MyWildCards/PP_Parts/Pussy/YoungPussy/Prompt__:1.5), show off pussy, show off nipples,
                     BREAK
-                    (perspired, sweat, tired, wet skin, oily skin, very dirty skin, various color paint on skin:1.4), (slightly wound, abrasion, scratches, grazed skin, bruise, cuts:1.0),
-                    BREAK
-                    __MyWildCards/ZZ_Common/Expressions/Female__, 
-                    __MyWildCards/ZZ_Common/Expressions/Light__,
-                    __MyWildCards/XX_Templates/03_KouyaShoumou/Pose/Upper__, 
-                    __MyWildCards/XX_Templates/03_KouyaShoumou/Pose/Lower__, smile, happy,
+                    __MyWildCards/99_Common/Expressions/Female__, 
+                    __MyWildCards/99_Common/Expressions/Light__,
+                    __MyWildCards/TT_Templates/03_KouyaShoumou/Poses/Upper__, 
+                    __MyWildCards/TT_Templates/03_KouyaShoumou/Poses/Lower__,
                     BREAK
                     relaxed, show off pussy, looking {at viewer | forward | afar}, from under crotch,
-            tornClothes_sailorSenshi:
+                    BREAK
+                    {(__MyWildCards/PP_Parts/FemaleEjaculation/Prompt__:1.5)|},
+            tornClothes:
                 Prompt: |-
                     night, ruins, wilderness, desert, wasteland, heath, barren, wild land, sand, gravels, rocks, rock mountain, wind,
                     BREAK
-                    (sailor senshi costume, leotard, skirt, explosive sailor senshi costume, torn sailor senshi costume, explosive leotard, torn leotard, :1.5),
-                    completely erected nipples, sneaker, socks, wet inner thighs, slim, slim legs,
+                    (ここに衣装情報, exploding 衣装, torn 衣装, socks, sneaker:1.5),
                     BREAK
-                    (pussy, pussy juice, minor labia, clitoral hood, clitoris, erect clitoris, urethral meatus, vagina, anus, anus slit:1.5), show off pussy, show off nipples,
+                    __MyWildCards/99_Common/Skins/White__,
                     BREAK
-                    (perspired, sweat, tired, wet skin, oily skin, very dirty skin, various color paint on skin:1.4), (slightly wound, abrasion, scratches, grazed skin, bruise, cuts:1.0),
+                    (completely erected nipples, cleavage:2.0), wet inner thighs, slim, slim legs,
                     BREAK
-                    __MyWildCards/ZZ_Common/Expressions/Female__, __MyWildCards/ZZ_Common/Expressions/Light__,
-                    __MyWildCards/XX_Templates/03_KouyaShoumou/Pose/Upper__, __MyWildCards/XX_Templates/03_KouyaShoumou/Pose/Lower__, smile, happy,
+                    (__MyWildCards/PP_Parts/Pussy/YoungPussy/Prompt__:1.5), show off pussy, show off nipples,
                     BREAK
-                    relaxed, show off pussy, looking {at viewer | forward | afar}, from under crotch,                
+                    (perspired, sweat, tired, wet skin, oily skin, very dirty skin, various color paint on skin:1.4), (slightly wound, abrasion, scratches, grazed skin, bruise, cuts:1.5),
+                    BREAK
+                    __MyWildCards/99_Common/Expressions/Female__, embarrassed, smile, happy,
+                    BREAK
+                    __MyWildCards/TT_Templates/03_KouyaShoumou/Poses/Upper__, 
+                    BREAK
+                    (__MyWildCards/TT_Templates/03_KouyaShoumou/Poses/Lower__:1.5), 
+                    BREAK
+                    {__MyWildCards/PP_Parts/FemaleEjaculation/Prompt__|},
             NegativePrompt:
                 pubic hair
             ADetailerPrompt:
@@ -688,46 +222,47 @@ MyWildCards:
                 (pubic hair, cervix:1.6), bad anatomy, multiple urinary meatus
             Poses:
                 Lower:
-                    - all fours
-                    - seiza
                     - kneeling
-                    - sitting
-                    - on back
-                    - on side
-                    - on stomach
-                    - reclining
-                    - crossed legs
-                    - sitting, crossed legs
-                    - on back, crossed legs
+                    - one side kneeling
+                    - lying on back
+                    - lying on side
+                    - sitting on the ground, reclining
                     - on side, crossed legs
-                    - on stomach, crossed legs
-                    - reclining, crossed legs
-                    - leaning forwads
-                    - leaning back
-                    - leaning to the side
-                    - arched back
-                    - arched back, crossed legs
-                    - yokozuwari
+                    - on side, open legs, one knee standing, asymmetric legs
+                    - sitting on the ground, reclining, crossed legs
+                    - sitting on the ground, leaning forwads
+                    - sitting on the ground, leaning back
+                    - sitting on the ground, leaning to the side
+                    - sitting on the ground, arched back
+                    - sitting on the ground, arched back, crossed legs
+                    - sitting on the ground, asymmetric legs
                     - squatting
-                    - wariza
+                    - squatting, leaning forwads
+                    - squatting, leaning to the side
+                    - squatting, leaning back
+                    - squatting, asymmetric legs
+                    - sitting on the ground, open legs, knee up,
+                    - sitting on the ground, open legs, m legs
+                    - sitting on the ground, bowlegged pose
+                    - sitting on the ground, bowlegged pose, asymmetric legs,
+                    - lying, bowlegged pose
                 Upper:
                     - bouncing breasts
                     - unaligned breasts
                     - {beckoning|pointing}
-                    - hand on own hip
-                    - hand on own thigh
+                    - hand on own knees
+                    - hand on own thighs
                     - hands on own chest
                     - hand on own arm
                     - head rest
                     - v
-                    - crossed arms
                     - v arms
                     - w arms
                     - tilt head
         04_Squat:
             Takibi: 
                 Prompt: |- #表情(pon)、服装(制服等無)
-                    __MyWildCards/ZZ_Common/Expressions/Female__,
+                    __MyWildCards/99_Common/Expressions/Female__,
                     BREAK
                     night, ruins, wilderness, desert, wasteland, heath, barren, wild land, sand, gravels, rocks, rock mountain, wind,
                     BREAK
@@ -736,6 +271,10 @@ MyWildCards:
                     no panties, (pussy,  spread pussy:1.8), (pussy juice, puffy pussy, labia majora, labia minora, puffy labia, clitoral hood, clitoris, erect clitoris, urinary meatus, vagina, anus, anus slit:1.5),
                     BREAK
                     (bonfire near pussy, light up pussy:1.4),
+                    BREAK
+                    {__MyWildCards/PP_Parts/FemaleEjaculation/Prompt__|},
+                    BREAK
+                    (dutch angle:1.5),
             Panties:
                 Prompt: |-
                     outdoors,
@@ -743,9 +282,24 @@ MyWildCards:
                     squatting, knees together feet apart, hands on own knees,
                     BREAK
                     panty peek, white panties, lace-trimmed panties,
+                    BREAK
+                    (dutch angle:1.5),
+            Clothes:
+                Prompt: |-                    
+                    (squatting:1.5), (slightly knees together:1.5), slightly feet apart, (leaning forward:1.5), hands on knees, 
+                    BREAK
+                    no panties, bare legs, slim, slim legs, 
+                    BREAK
+                    embarrassed, orgasm, ecstasy, trembling,
+                    BREAK
+                    (__MyWildCards/PP_Parts/Pussy/YoungPussy/Prompt__:1.6),
+                    BREAK
+                    {__MyWildCards/PP_Parts/FemaleEjaculation/Prompt__|},
+                    BREAK
+                    (dutch angle, from under crotch:2.0),
             PinHeel:
                 Prompt: |-
-                    (off-shoulder one-piece dress, exposed shoulders, metallic dark-blue gradient dress), (stiletto heels, pumps, thin sole:1.4),
+                    ({harem outfit | off-shoulder one-piece dress, exposed shoulders}, metallic gradient dress), (stiletto heels, pumps, thin sole:1.4),
                     BREAK
                     (squatting:1.5), (slightly knees together:1.5), slightly feet apart, (leaning forward:1.5), hands on knees, 
                     BREAK
@@ -755,12 +309,12 @@ MyWildCards:
                     BREAK
                     (pussy, slightly spread pussy, pussy juice, minor labia, clitoral hood, clitoris, erect clitoris, urethral meatus, vagina, anus, anus slit:1.6),
                     BREAK
-                    (female ejaculation, female ejaculation from upper pussy,  female ejaculation from urinary meatus, female ejaculation from under clitoris:2.0),
+                    {__MyWildCards/PP_Parts/FemaleEjaculation/Prompt__|},
                     BREAK
-                    dutch angle,
+                    (dutch angle:1.5),
             Zenra_onBed:
                 Prompt: |-
-                    __MyWildCards/ZZ_Common/Expressions/Female__,
+                    __MyWildCards/99_Common/Expressions/Female__,
                     BREAK
                     indoor, bed room, feet on bed,
                     BREAK
@@ -771,6 +325,10 @@ MyWildCards:
                     perspired, sweat, slim legs, wet inner thighs, (from under crotch, dynamic angle:1.4), 
                     BREAK
                     no panties, (pussy,  slightly spread pussy:1.6), (pussy juice, labia majora, labia minora, puffy labia, clitoral hood, clitoris, erect clitoris, urinary meatus, vagina, anus, anus slit:1.5)
+                    BREAK
+                    {__MyWildCards/PP_Parts/FemaleEjaculation/Prompt__|},
+                    BREAK
+                    (dutch angle:1.5),
             NegativePrompt:
                 (pubic hair, object_insertion, object inserting in pussy, object with pussy, object near pussy, object sticking with pussy), bar censor
             ADetailerPrompt:
@@ -780,7 +338,7 @@ MyWildCards:
         05_EmphasizedBreasts:
             ChestHarness_Leather:
                 Prompt: |-
-                    __MyWildCards/ZZ_Common/CameraAngles__,
+                    __MyWildCards/99_Common/CameraAngles__,
                     BREAK
                     night, ruins, wilderness, desert, wasteland, heath, barren, wild land, sand, gravels, rocks, rock mountain, wind,
                     BREAK
@@ -788,12 +346,12 @@ MyWildCards:
                     BREAK
                     emphasize breasts, (covered erected nipples:1.5), upper body, close-up breasts, looking {at viewer | forward | afar},
                     BREAK
-                    __MyWildCards/ZZ_Common/Poses/Female/Lower__, __MyWildCards/ZZ_Common/Poses/Female/Upper__, __MyWildCards/ZZ_Common/Expressions/Female__,
+                    __MyWildCards/99_Common/Poses/Female/Lower__, __MyWildCards/99_Common/Poses/Female/Upper__, __MyWildCards/99_Common/Expressions/Female__,
             Hawaian_ShirtTied:
                 Prompt:  |-
                     sky, sunlight,sea,
                     BREAK
-                    solo, {;d,|} smile, __MyWildCards/ZZ_Common/Poses/Female/Upper__, cleavage, navel, collarbone, eyewear on head, 
+                    solo, {;d,|} smile, __MyWildCards/99_Common/Poses/Female/Upper__, cleavage, navel, collarbone, eyewear on head, 
                     BREAK
                     (white shorts, white shirt, open shirt, tied shirt, no bra, covered erected nipples:1.3), wet body,
             AnnaMiller:
@@ -855,7 +413,17 @@ MyWildCards:
                     completely erected nipples, arms behind back, arched back, open chest, leaning backward, contrapposto,
                     BREAK
                     upper body, {slightly|} from below, quarterly from {right | left} side, {looking at viewer, smile | looking away, emotionless | dilated pupils, embarrassed, ecstasy, gasping for breath},
-
+            CityNeon_Exp:
+                Prompt: |-
+                    New York street corner, cityscape with many neon signs, on a rain-soaked road, night, neon light reflecting on the wet road, night, cinematic lighting, 
+                    BREAK
+                    teaming body, (completely naked:1.4), erect nipples, arms behind back, arched back, open chest, sweat, breath, 
+                    BREAK
+                    (wet body, night, neon light reflecting on the wet body:4.0), floating hair,
+                    BREAK
+                    {looking at viewer, smile | looking away, emotionless | dilated pupils, embarrassed, ecstasy, gasping for breath}, 
+                    BREAK
+                    (dutch angle:1.5), (upper body:1.5),
         07_WindLiftSkirt:
             SkirtTug_BackPanties: 
                 Prompt: |-
@@ -879,7 +447,7 @@ MyWildCards:
                     cowboy shot, from below
         08_OpenHood: 
             Prompt: |- #表情(smile等無)
-                __MyWildCards/ZZ_Common/CameraAngles__, poolside, nature, sunshine,  lens flare,
+                __MyWildCards/99_Common/CameraAngles__, poolside, nature, sunshine,  lens flare,
                 BREAK
                 looking {at viewer | forward | afar}, 
                 BREAK
@@ -887,47 +455,47 @@ MyWildCards:
                 BREAK
                 topless, open hoodie, breasts out, nipples, erect nipples, collarbone,
                 BREAK
-                __MyWildCards/ZZ_Common/Poses/Female/Lower__, __MyWildCards/ZZ_Common/Poses/Female/Upper__
+                __MyWildCards/99_Common/Poses/Female/Lower__, __MyWildCards/99_Common/Poses/Female/Upper__
             NegativePrompt: |-
                 (bikini top, bikini top string:1.2)
 
         09_ExplodingClothes:
             Auto:
                 Prompt: |-
-                    @ @, white bra, (exploding clothes, exploding bra,  exploding panties, torn clothes, torn bra, torn panties:1.5), bouncing breasts, unaligned breasts, nipples, pussy, motion blur, floating hair, 
+                    ここに服装, 
                     BREAK
-                    panicking, embarrassed, __MyWildCards/XX_Templates/09_ExplodingClothes/Expressions/Light__, 
-                    __MyWildCards/XX_Templates/09_ExplodingClothes/Poses/Upper__,
+                    white bra, (exploding clothes, exploding bra, exploding panties, torn clothes, torn bra, torn panties:1.5), bouncing breasts, unaligned breasts, nipples, pussy, motion blur, floating hair, 
                     BREAK
-                    dutch angle,
+                    surprised, panicking, embarrassed, __MyWildCards/TT_Templates/09_ExplodingClothes/Expressions/Light__, 
+                    __MyWildCards/TT_Templates/09_ExplodingClothes/Poses/Upper__,
+                    BREAK
+                    (dutch angle:1.5),
             ManHands:
                 Prompt: |-
                     @ @, (male hands undressing another,man hands tearing clothes:1.5), 
                     BREAK
                     white bra, (exploding clothes, exploding bra, exploding panties, torn clothes, torn bra, torn panties:1.5), bouncing breasts, unaligned breasts, nipples, pussy, motion blur, floating hair, 
                     BREAK
-                    panicking, embarrassed, __MyWildCards/XX_Templates/09_ExplodingClothes/Expressions/Light__, 
-                    __MyWildCards/XX_Templates/09_ExplodingClothes/Poses/Upper__,
+                    panicking, embarrassed, __MyWildCards/TT_Templates/09_ExplodingClothes/Expressions/Light__, 
+                    __MyWildCards/TT_Templates/09_ExplodingClothes/Poses/Upper__,
                     BREAK
-                    dutch angle,
+                    (dutch angle:1.5),
             ManHands2:
                 Prompt: |-
                     in school
                     BREAK
                     torn clothes,exploding clothes,tearing clothes,grabbing clothes,pov hands,surrounded many hands,
                     BREAK
-                    crying face, closed eye, panicking, torn clothes, pussy, anus, nipple, gang bang, surround at many human hands, hold arm, hold leg, hold hand, breast grab, hold waist, hold ankle, hold shoulder, from directly below, dutch angle, ass focus,
+                    crying face, closed eye, panicking, torn clothes, pussy, anus, nipple, gang bang, surround at many human hands, hold arm, hold leg, hold hand, breast grab, hold waist, hold ankle, hold shoulder, from directly below, (dutch angle:1.5), ass focus,
 
             Poses:
                 Upper:
                     - bouncing breasts
                     - unaligned breasts
-                    - hand on own hip
                     - hand on own thigh
                     - hands on own chest
                     - hand on own arm
                     - head rest
-                    - crossed arms
                     - v arms
                     - w arms
                     - tilt head
@@ -937,29 +505,10 @@ MyWildCards:
                 - light frown
                 - embarassed
                 - panicking
-        10_PoolShiri:
-            Prompt:  |-
-                outdoors, pool, day,
-                BREAK
-                cropped legs,
-                on stomach, partially submerged, legs in water,
-                smile, blush,
-                wide hips, anus peek, cameltoe, wet, wet hair,
-                micro bikini,
-                on innertube,
-                BREAK
-                looking at viewer, from behind,
-        
-        11_MetalicBikini:
-            Prompt: |-
-                metallic bikini,{gold bikini | silver bikini }, o-ring bikini, o-ring bikini top, multi-strapped bikini,
-                BREAK
-                underboob,pool,taut clothes,(see-through_swimsuit:0.9),(cameltoe:0.6),(covered erected nipples:1.4),(dynamic pose,cinematic angle)
-        
-        12_Burusera:
+        10_Burusera:
             Burusera:
                 Prompt: |-
-                    __MyWildCards/ZZ_Common/CameraAngles__,
+                    __MyWildCards/99_Common/CameraAngles__,
                     BREAK
                     looking {at viewer | forward | afar}, 
                     BREAK
@@ -967,21 +516,21 @@ MyWildCards:
                     BREAK
                     burusera, (serafuku:1.4), (no skirt, buruma:1.4),
                     BREAK
-                    __MyWildCards/ZZ_Common/Poses/Female/Lower__, __MyWildCards/ZZ_Common/Poses/Female/Upper__
+                    __MyWildCards/99_Common/Poses/Female/Lower__, __MyWildCards/99_Common/Poses/Female/Upper__
             Buruma:
                 Prompt: |-
-                    __MyWildCards/ZZ_Common/CameraAngles__,
+                    __MyWildCards/99_Common/CameraAngles__,
                     BREAK
-                    __MyWildCards/ZZ_Common/Expressions/Female__,
+                    __MyWildCards/99_Common/Expressions/Female__,
                     BREAK
                     outdoor, gymnastic ground, sunshine, lens flare,
                     BREAK
                     navy classic high-cut buruma, polyester  buruma, buruma with ribbed waistband, white short-sleeved gym shirt with blue collar and sleeve bands, ribbed cuffs,
                     BREAK
-                    __MyWildCards/ZZ_Common/Poses/Female/Lower__, __MyWildCards/ZZ_Common/Poses/Female/Upper__, looking {at viewer | forward | afar}, 
+                    __MyWildCards/99_Common/Poses/Female/Lower__, __MyWildCards/99_Common/Poses/Female/Upper__, looking {at viewer | forward | afar}, 
             Buruma_adjusting:
                Prompt: |-
-                __MyWildCards/ZZ_Common/Expressions/Female__,
+                __MyWildCards/99_Common/Expressions/Female__,
                 BREAK
                 outdoor, gymnastic ground, sunshine, lens flare,
                 BREAK
@@ -1000,7 +549,34 @@ MyWildCards:
             - subtle gesture of adjusting wedged bloomers with one hand
             - adjusting gym bloomers
 
-        14_ CavemanBack:
+        11_ ProjectileLactation: 
+            Prompt: |-
+                embarrassed, smile, parted lips,
+                BREAK
+                (arched back:1.5), breasts, grab breasts, (projectile lactation:1.5), 
+                BREAK
+                (dutch angle:1.5), from below, upper body,
+
+        12_PoolShiri:
+            Prompt:  |-
+                outdoors, pool, day,
+                BREAK
+                cropped legs,
+                on stomach, partially submerged, legs in water,
+                smile, blush,
+                wide hips, anus peek, cameltoe, wet, wet hair,
+                micro bikini,
+                on innertube,
+                BREAK
+                looking at viewer, from behind,
+        
+        13_MetalicBikini:
+            Prompt: |-
+                metallic bikini,{gold bikini | silver bikini }, o-ring bikini, o-ring bikini top, multi-strapped bikini,
+                BREAK
+                underboob,pool,taut clothes,(see-through_swimsuit:0.9),(cameltoe:0.6),(covered erected nipples:1.4),(dynamic pose,cinematic angle)
+
+        14_CavemanBack:
             Prompt: |-
                 dark, cave, wilderness, 
                 BREAK
@@ -1013,18 +589,7 @@ MyWildCards:
                 bare shoulders, hair between eyes, steaming body, no bra,cleavage, :d, overall shorts, areolae slip, nipples,
                 BREAK
                 cowboy shot,from side, looking at viewer
-    
-        PP_Parts:
-                FemaleEjaculation: #温泉以外では綺麗に出ない
-                    Prompt: |- 
-                        (female ejaculation, female ejaculation from upper pussy,  female ejaculation from urinary meatus, female ejaculation from under clitoris:2.0)
-                    NegativePrompt:
-                        (pubic hair, cervix:1.6)
-                    ADetailerPrompt:
-                        (pussy, young pussy, spread pussy, puffy pussy, pussy juice, labia majora, labia minora, puffy labia, clitoral hood, clitoris, erect clitoris, urinary meatus, vagina, anus, anus slit:2.0), (female ejaculation, female ejaculation from upper pussy, female ejaculation from urinary meatus, show off female  ejaculation:2.0)
-                    ADetailerNegativePrompt:
-                        (pubic hair, cervix:1.6), bad anatomy, multiple urinary meatus, object insertion
-            
+               
         TT_Test_chu:
             PopButton: |-
                 upper body, shirt, wardrobe malfunction, motion lines, bra peek, blush, flying button, popped button,
@@ -1063,7 +628,7 @@ MyWildCards:
                 BREAK
                 undone bra by both hands, (collarbone, nipples:1.6),
                 BREAK
-                dutch angle, looking at viewer
+                (dutch angle:1.5), looking at viewer
             Beach_no_Yuwaku: |-
                 bikini, sitting, stretching, knee up, arched back, arm support, pulling own clothes, (strap pull), swimsuit pull, tilted head, looking at viewer, one eye closed, grin,
                 BREAK
@@ -1193,7 +758,7 @@ MyWildCards:
                 BREAK
                 buttock up, (looking at viewer:1.5), 
                 BREAK
-                dutch angle, from back
+                (dutch angle:1.5), from back
             Running_hanra: |-
                 outdoor, nature, on road, 
                 BREAK
@@ -1222,207 +787,74 @@ MyWildCards:
                 breasts, erect nipples, small areola, covered nipples, skin dentation, cameltoe, looking at viewer, blush, skirt around one leg, holding, navel, ribbon, cleavage, sitting, school uniform, see-through underwear, side-tie panties, chantilly lace panties, spread legs, chantilly lace bra, clothes lift, chair, shirt lift, undressing, sweater vest, black panties, black bra, black thighhighs, lace-trimmed legwear, classroom,
                 BREAK
                 2boys, male school uniform, erection under clothes, holding smartphone, standing, faceless male, head_out_of_frame,
-    ZZ_Common:
-        CameraAngles:
-            - dutch angle
-            - from above
-            - from behind
-            - from behind, looking back
-            - from below
-            - from side
-            - from side, from below, dutch angle
-            - straight-on
-            - three quarter view
-            - three quarter view, looking at viewer
-            - foreshortening #遠近法
-        Locations:
-            - shore, day
-            - shore, sunset
-            - field, day
-            - field, night, starry sky
-            - forest, sunbeam
-            - forest, snow, snowing
-            - forest, night, fireflies
-            - sidewalk, village
-            - sidewalk, village, snow
-            - cave, waterfall
-            - ruins, magic
-            - church, stained glass, indoors
-            - convenience store
-            - city, snowing
-            - city, rooftop, night, moon
-            - city, night
-            - cliff, cityscape, trees
-            - indoors, window, space
-            - indoors, bedroom, night
-            - indoors, bedroom
-            - indoors
-            - indoors, stage, dark, stage lights
-            - outdoors, stage
-            - indoors, library
-            - indoors, cafe
-            - outdoors, cafe, stool, table
-            - outdoors, lighthouse, shore, night, starry sky
-            - indoors, glass wall, carpet, ottoman_(furniture)
-            - park, raining
-            - indoors, church, ruins
-            - simple background, white background
-            - simple background, black background
-            - simple background, purple background
-            - shrine, dark, night
-            - aquarium, dark
-            - underwater, bubble background, gradient background, blue background, black background, floating
-            - desert, stone wall, night, moonlight
-        LocationModifier:
-            - photo background
-            - blurry background
-            - collage background
-            - watercolor background
-            - abstract background
-            - sidelighting
-            - backlighting, lens flare
-            - monochrome background
-            - dithered background
-            - fisheye, close-up
-            - glint, bloom
-            - wind
-        Outlines:
-            - chromatic aberration
-            - white outline
-            - colored outline
-            - halftone outline
-            - outer glow
-            - no lineart
-            - colored lineart
-            - glowing
-            - backlighting
-            - backlighting, shiny skin
-            - ((((digital dissolve, glitch, static, scanlines))))
-            - doily
-        AnimeStyle:
-            anime coloring, anime screencap, anime, anime style, anime screencap, anime coloring, source anime, cinematic lighting, animated gif, anime screenshot, cel shading, megami magazine    
-        Poses:
-            Female:
-                Lower:
-                    - all fours
-                    - seiza
-                    - kneeling
-                    - sitting
-                    - contrapposto
-                    - on back
-                    - on side
-                    - on stomach
-                    - reclining
-                    - crossed legs
-                    - sitting, crossed legs
-                    - contrapposto, crossed legs
-                    - on back, crossed legs
-                    - on side, crossed legs
-                    - on stomach, crossed legs
-                    - reclining, crossed legs
-                    - leaning forwads
-                    - leaning back
-                    - leaning to the side
-                    - arched back
-                    - arched back, crossed legs
-                    - standing
-                    - yokozuwari
-                    - squatting
-                    - wariza
-                Upper:
-                    - bouncing breasts
-                    - unaligned breasts
-                    - \{beckoning|pointing\}
-                    - hand on own hip
-                    - hand on own thigh
-                    - hands on own chest
-                    - hand on own arm
-                    - head rest
-                    - v
-                    - crossed arms
-                    - v arms
-                    - w arms
-                    - tilt head
-                    - paw pose
-                    - gyaru v
-                    - v over eye
-            Male:
-                Upper:           
-                    - salute
-                    - hand in pocket
-                    - hands in pockets
-        Expressions:
-            Light:
-                - nervous
-                - light smile
-                - light frown
-            Female:
-                - smile, open mouth
-                - smile, closed mouth
-                - closed eyes, smile, open mouth
-                - closed eyes, smile, closed mouth
-                - hand to own mouth, laughing, closed eyes
-                - smile, ;d
-                - light smile, closed mouth, looking to the side
-                - closed eyes, open mouth
-                - parted lips, embarrassed
-                - looking to the side, closed mouth, embarrassed
-                - serious
-                - half-closed eyes, nervous
-                - half-closed eyes, closed mouth, annoyed
-                - shaded face, looking down, closed mouth
-                - angry, :T, looking to the side
-            Ecstacy:
-                - ^^^ #体をびくびくさせる
-                - loving aura
-            Mouths:
-                GizagizaMouth:
-                    wavy mouth
-                Yubi_de_Egao:
-                    fingersmile
-            Eyes:
-                Guruguru:
-                    - \@_\@
-                    - \@ \@
-                HeartEye:
-                    heart-shaped pupils
-                EmptyEyes:
-                    empty eyes
-                NikoNiko_deform:
-                    ^ ^,\:d,no nose
-        Fukidashi: #吹出(マンガ的表現)      
-            Heart:
-                spoken heart
-            QuestionMark: 
-                spoken question mark
-        Symbol:
-            Star:
-                star_(symbol)
-        Clothing:
-                - kimono
-                - pajamas
-                - collared shirt, necktie, suit, brown pants
-                - hooded sweater, sweatpants
-                - sweater, fur-trimmed pants
-                - shirt, shorts
-                - white shirt, black jacket, torn pants
-                - Extra:
-                    - white shirt, lab coat, stethoscope
-                    - patchwork clothes, satchel, sleeves
-                    - \{green tunic,red trim|purple tunic, gold trim\}
-                    - ancient egyptian clothes
-                    - pirate, white shirt, epaulettes,black coat, pirate hat, black pants
-                    - mummy costume,covered nipples,areola slip
-                    - breast curtains, covered nipples
-                    - harem outfits
-        CharacterStyleDestabilizer:
-                - animification
-                - toon (style), style parody, cartoon network
-                - style parody, cartoonized, nickelodeon
-                - style parody, retro artstyle
-        accesary:
-            NipplePiearcing:
-                nipple piercing
-            NippleRings:
-                nipple rings
+            RacingQueen: |-
+                car,solo,motor vehicle, breasts, smile,,navel, race queen,lying, sports car,midriff, crop top, stomach, on side, grin, bare shoulders, skirt,thighs, shorts, belt, feet out of frame, bare legs, cleavage, white shorts, bare arms, sleeveless, on vehicle, shirt, miniskirt, white skirt, cleavage cutout, legs, clothing cutout, sleeveless shirt, green bow, parted lips, white shirt, white belt, halterneck, blush, vehicle focus, racecar, short shorts,wet,nipples,covered nipples, race track,
+                BREAK
+                looking at viewer
+            Pantie_fromBack: |-
+                from below, from behind, bent over,
+                pantie, white pantie, panty shot, wind lift, skirt lift,
+                BREAK
+                embarrassed, smile,
+                BREAK
+                looking back, looking at viewer,
+            Pantie_fromBack2: |-
+                Indoors, classroom, desk, chair, window,
+                BREAK
+                looking at viewer, blush, ^^^, surprised, long sleeves, open mouth, ribbon, jacket, full body, school uniform, underwear, white panties, ass, white socks, miniskirt, looking back, from behind, side-tie panties, thong, cameltoe, partially visible vulva, partially visible puckered anus, wedgie, kneehighs, brown shoes, pantyshot, loafers, outline, all fours, 
+            Pantie_sleepHizatame: |-
+                school uniform, underwear, sleeping, panties, solo, couch, breasts, closed eyes, open mouth, blush, pillow, collarbone, white panties, zzz,feet, skirt, on couch, toes, long sleeves, drooling, serafuku, on back, lying, knee up, foot out of frame, pantyshot, winter uniform, sailor collar, shirt, legs, leg up, white socks,
+
+            UfuunPose: |-
+                completely naked, arms behind head, arched back, wariza,
+                BREAK
+                embarrassed, smile,
+                BREAK
+                (dutch angle:1.5),
+            MaicchingPose: |-
+                embarrassed, smile, happy
+                BREAK
+                from back, looking back, standing on one leg, arms crossed, high heels,(foot up to back:2.0),
+            Cleavage_uwame: |-
+                blurry background, on bed,
+                BREAK
+                smile, blush, open mouth,
+                BREAK
+                breasts, cleavage, sitting, collarbone, upper teeth only,
+                BREAK
+                shirt, underwear, short sleeves, thighs, teeth, sweat, shorts, sweatdrop, blurry, bra, short shorts,  blue shirt, t-shirt, blue shorts, between legs, hand between legs, blue bra, (head out of frame, eyes out of frame:1.2), downblouse, aqua shirt, bra peek, (areola peek:1.2),
+            Cleavage_nanameback: |-
+                breasts, blush, open mouth, cleavage, bare shoulders, back, upper body, flower, hair ribbon, white dress, from behind, off shoulder, from side, white flower, from above, down blouse, blue sky, day, flower garden,
+            Cleavage_kigae: |-
+                breasts, underwear, bra, solo, panties, pink bra, locker, pink panties, locker room, navel, cleavage, underwear only, undressing, collarbone, short hair, indoors, bow bra, closed mouth, leaning forward, cowboy shot, bow panties, arms behind back, standing, strap slip, dressing, blurry,
+
+            Porori_bunny: |-
+                black playboy bunny,frilled skirt,fake rabbit ears,white detached collar,wrist cuffs,
+                BREAK
+                (bouncing breasts),unaligned breasts,(motion blur),breasts out,nipple,surprised,blush,undressing,looking down,(!?),^^^,
+                BREAK
+                ((holding cocktail shaker)),((shaking)),hands up,
+                BREAK
+                bar (place), indoors,upper body,
+            Inmon_sounyu: |-
+                completely nude,squatting cowgirl position,(imminent vaginal),((glowing pubic tattoo)),pussy,arms behind head, armpits,knees apart,
+                (angry),(blush),embarrassed, open mouth,body blush,sweat,glaring,(tears),looking down,twitching,
+                pov,big penis, penis insertion, from below
+            Buruma_nature: |-
+                outdoor, nature,
+                T-shirt, navy buruma, highleg jersy buruma,
+                BREAK
+                __MyWildCards/99_Common/Poses/Female/Lower__, __MyWildCards/99_Common/Poses/Female/Upper__,
+                BREAK
+                (dutch angle:1.5),
+            AgedDown_bukabukaShirts:
+                (aged down:1.5),
+                oversized shirt, naked shirt, center opening, bare shoulders, sleeves past fingers,
+                BREAK
+                looking at viewer, 
+            Submerged_afloat: |-
+                only water, (deep water:4.0),
+                BREAK
+                completely naked, pussy, relaxed, (afloat on back, head submerged:2.0) ,(T-Pose, stretch legs, thighs submerged:1.2), (half submerged, water level at breasts side, water level at face:4.0), (afloat:1.5), nipples, high angle, looking up,
+
 

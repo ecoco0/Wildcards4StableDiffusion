@@ -1,0 +1,247 @@
+MyWildCards:
+    04_Qualities:
+        Prompt:
+            masterpiece, best_quality
+        CopyCatIllustrious:
+            Prompt:
+                masterpiece, best_quality
+            NegativePrompt:
+                pubic hair
+            NegativePrompt_Pussy:
+                (pubic hair, object_insertion, object inserting in pussy, object with pussy, object near pussy, object sticking with pussy:2.0), bar censor
+   
+    05_Censor:
+        NSFW:
+            nsfw, explicit, uncensored
+        Sensitive:
+            sensitive, uncensored 
+        Safe:
+            safe, uncensored
+    99_Common:
+        CameraAngles:
+            - dutch angle
+            - from above
+            - from behind
+            - from behind, looking back
+            - from below
+            - from side
+            - from side, from below, dutch angle
+            - straight-on
+            - three quarter view
+            - three quarter view, looking at viewer
+            - foreshortening #遠近法
+        Locations:
+            - shore, day
+            - shore, sunset
+            - field, day
+            - field, night, starry sky
+            - forest, sunbeam
+            - forest, snow, snowing
+            - forest, night, fireflies
+            - sidewalk, village
+            - sidewalk, village, snow
+            - cave, waterfall
+            - ruins, magic
+            - church, stained glass, indoors
+            - convenience store
+            - city, snowing
+            - city, rooftop, night, moon
+            - city, night
+            - cliff, cityscape, trees
+            - indoors, window, space
+            - indoors, bedroom, night
+            - indoors, bedroom
+            - indoors
+            - indoors, stage, dark, stage lights
+            - outdoors, stage
+            - indoors, library
+            - indoors, cafe
+            - outdoors, cafe, stool, table
+            - outdoors, lighthouse, shore, night, starry sky
+            - indoors, glass wall, carpet, ottoman_(furniture)
+            - park, raining
+            - indoors, church, ruins
+            - simple background, white background
+            - simple background, black background
+            - simple background, purple background
+            - shrine, dark, night
+            - aquarium, dark
+            - underwater, bubble background, gradient background, blue background, black background, floating
+            - desert, stone wall, night, moonlight
+        LocationModifier:
+            - photo background
+            - blurry background
+            - collage background
+            - watercolor background
+            - abstract background
+            - sidelighting
+            - backlighting, lens flare
+            - monochrome background
+            - dithered background
+            - fisheye, close-up
+            - glint, bloom
+            - wind
+        Outlines:
+            - chromatic aberration
+            - white outline
+            - colored outline
+            - halftone outline
+            - outer glow
+            - no lineart
+            - colored lineart
+            - glowing
+            - backlighting
+            - backlighting, shiny skin
+            - ((((digital dissolve, glitch, static, scanlines))))
+            - doily
+        AnimeStyle:
+            anime coloring, anime screencap, anime, anime style, anime screencap, anime coloring, source anime, cinematic lighting, animated gif, anime screenshot, cel shading, megami magazine    
+        Poses:
+            Female:
+                Lower:
+                    - all fours
+                    - seiza
+                    - kneeling
+                    - sitting
+                    - contrapposto
+                    - on back
+                    - on side
+                    - on stomach
+                    - reclining
+                    - crossed legs
+                    - sitting, crossed legs
+                    - contrapposto, crossed legs
+                    - on back, crossed legs
+                    - on side, crossed legs
+                    - on stomach, crossed legs
+                    - reclining, crossed legs
+                    - leaning forwads
+                    - leaning back
+                    - leaning to the side
+                    - arched back
+                    - arched back, crossed legs
+                    - standing
+                    - yokozuwari
+                    - squatting
+                    - wariza
+                Upper:
+                    - bouncing breasts
+                    - unaligned breasts
+                    - \{beckoning|pointing\}
+                    - hand on own hip
+                    - hand on own thigh
+                    - hands on own chest
+                    - hand on own arm
+                    - head rest
+                    - v
+                    - crossed arms
+                    - v arms
+                    - w arms
+                    - tilt head
+                    - paw pose
+                    - gyaru v
+                    - v over eye
+            Male:
+                Upper:           
+                    - salute
+                    - hand in pocket
+                    - hands in pockets
+        Expressions:
+            Light:
+                - nervous
+                - light smile
+                - light frown
+            Female:
+                - smile, open mouth
+                - smile, closed mouth
+                - closed eyes, smile, open mouth
+                - closed eyes, smile, closed mouth
+                - hand to own mouth, laughing, closed eyes
+                - smile, ;d
+                - light smile, closed mouth, looking to the side
+                - closed eyes, open mouth
+                - parted lips, embarrassed
+                - looking to the side, closed mouth, embarrassed
+                - serious
+                - half-closed eyes, nervous
+                - half-closed eyes, closed mouth, annoyed
+                - shaded face, looking down, closed mouth
+                - angry, :T, looking to the side
+            Ecstacy:
+                - ^^^ #体をびくびくさせる
+                - loving aura
+            Mouths:
+                GizagizaMouth:
+                    wavy mouth
+                Yubi_de_Egao:
+                    fingersmile
+            Eyes:
+                Guruguru:
+                    - \@_\@
+                    - \@ \@
+                HeartEye:
+                    heart-shaped pupils
+                EmptyEyes:
+                    empty eyes
+                NikoNiko_deform:
+                    ^ ^,\:d,no nose
+        Skins:
+            White:
+                Pale skin
+
+        Fukidashi: #吹出(マンガ的表現)      
+            Heart:
+                spoken heart
+            QuestionMark: 
+                spoken question mark
+        Symbol:
+            Star:
+                star_(symbol)
+        Clothing:
+                - kimono
+                - pajamas
+                - collared shirt, necktie, suit, brown pants
+                - hooded sweater, sweatpants
+                - sweater, fur-trimmed pants
+                - shirt, shorts
+                - white shirt, black jacket, torn pants
+                - Extra:
+                    - white shirt, lab coat, stethoscope
+                    - patchwork clothes, satchel, sleeves
+                    - \{green tunic,red trim|purple tunic, gold trim\}
+                    - ancient egyptian clothes
+                    - pirate, white shirt, epaulettes,black coat, pirate hat, black pants
+                    - mummy costume,covered nipples,areola slip
+                    - breast curtains, covered nipples
+                    - harem outfits
+        CharacterStyleDestabilizer:
+                - animification
+                - toon (style), style parody, cartoon network
+                - style parody, cartoonized, nickelodeon
+                - style parody, retro artstyle
+        Cloth:
+            Sailormoon_SailorSenshiUniform:
+                sailor senshi uniform, leotard, mini skirt
+            Gochiusa_rabbitHouseUniform:
+                rabbit house uniform
+            Gochiusa_FleurDeLapinUniform:
+                fleur de lapin uniform
+            BrendS_stileUniform:
+                stile uniform
+            Hooters:
+                hooters uniform
+            CuplessBra:
+                cupless bra
+            CrotchlessPanties:
+                crotchless panties
+            BukaBukaShirts: |-
+                oversized shirt,center opening, bare shoulders, sleeves past fingers,
+            Boufuri_SallyCostume:
+                white ribbon, breast armor, blue coat, scarf, white leotard, white gloves, blue pants, black boots, thighhighs
+            Boufuri_SallyCostume_skirt:
+                white ribbon, breast armor, blue coat, scarf, white leotard, white gloves, blue skirt, black boots, thighhighs
+        Accesary:
+            NipplePiearcing:
+                nipple piercing
+            NippleRings:
+                nipple rings
