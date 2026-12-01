@@ -3,28 +3,26 @@ MyWildCards:
         Pussy:
             YoungPussy:
                 Prompt:
-                    pussy, puffy pussy, young pussy, {spread pussy,|} spread vulva, spread labia, spread labia majora,  spread labia minora, pussy juice, labia majora, labia minora, puffy labia, erected clitoris, urethral meatus, vagina, anus, anus slit
+                    pussy, puffy pussy, young pussy, {spread pussy,|} spread vulva, spread labia, spread labia majora, spread labia minora, pussy juice, labia majora, labia minora, puffy labia, {cervix|}, erect clitoris, opening urethral, urethral opening, urethral meatus, vagina, anus, anus slit
                 NegativePrompt:
                     (pubic hair,cervix:1.6)
             UsedMaturePussy:        
                 Prompt:
-                    pussy, spread pussy, pussy juice, labia majora, labia minora, puffy labia, clitoral hood, clitoris, erect clitoris, urethral meatus, vagina, intravaginal, cervix, anus, anus slit
+                    pussy, spread pussy, pussy juice, labia majora, labia minora, puffy labia, clitoral hood, clitoris, erect clitoris, opening urethral, vagina, intravaginal, cervix, anus, anus slit
                 NegativePrompt:
                     (pubic hair:1.6)
         FemaleEjaculation: #温泉以外では綺麗に出ない
             Prompt: |- 
-                female ejaculation, female ejaculation from upper pussy, female ejaculation from urinary meatus, female ejaculation from under clitoris
+                female ejaculation, female ejaculation from opening urethral
             NegativePrompt:
                 (pubic hair, cervix:1.6)
-    SS_Sex:
-        TaimenZai: |-
-            (completely naked girl, hug, breast press,leg lock:1.5), naughty face girl,
-            BREAK
-            (orgasm girl, trembling girl, heavy breathing girl:1.5), smile,
-            BREAK
-            1boy,(faceless boy, clothed boy, sitting boy, white shirt boy:1.5), implied sex,implied ejaculation,
-            BREAK
-            (dutch angle:1.5),
+        Nipple: #nipples_v2_yolov11s-seg.pt ADetelerで
+            ADetailerPrompt:
+                (nipple, erect nipple:2.0), (mammary, mammary gland:2.0),
+        
+        Sweat:
+            Prompt:
+                perspired, sweat, glistening, wet skin, sweat profusely, sweat droplets
 
     TT_Templates:
         00_PonDashi:
@@ -99,14 +97,14 @@ MyWildCards:
                     BREAK
                     erect nipples,
                     BREAK
-                    pussy, young pussy, tight pussy, minor labia, clitoral hood, clitoris, erect clitoris, urethral meatus, vagina, tight vagina, pussy juice, (slightly spreading pussy, masturbation:1.4),
+                    pussy, young pussy, tight pussy, minor labia, clitoral hood, clitoris, erect clitoris, opening urethral, vagina, tight vagina, pussy juice, (slightly spreading pussy, masturbation:1.4),
             Yuwaku_in_school:
                 Prompt: |-
                     school uniform, white lace panties, panties around one leg, socks, shoes,
                     BREAK
                     on desk, {m legs | knee up}, 
                     BREAK
-                    pussy, spreading own pussy, young pussy, tight pussy, minor labia, clitoral hood, clitoris, erect clitoris, urethral meatus, vagina, tight vagina, pussy juice, 
+                    pussy, spreading own pussy, young pussy, tight pussy, minor labia, clitoral hood, clitoris, erect clitoris, opening urethral, vagina, tight vagina, pussy juice, 
                     naughty face, aroused, heavy breathing, looking at viewer, head tilt
                     BREAK
                     __MyWildCards/PP_Parts/FemaleEjaculation/Prompt__,
@@ -118,10 +116,9 @@ MyWildCards:
             NegativePrompt:
                 pubic hair
             ADetailerPrompt:
-                (pussy, young pussy, spread pussy, pussy juice, labia majora, labia minora, puffy labia, clitoral hood, clitoris, erect clitoris, urinary meatus, vagina, anus, anus slit:2.0)
+                (pussy, young pussy, spread pussy, pussy juice, labia majora, labia minora, puffy labia, clitoral hood, clitoris, erect clitoris, urethral openung, vagina, anus, anus slit:2.0)
             ADetailerNegativePrompt:
-                (pubic hair, cervix:1.6), bad anatomy, multiple urinary meatus
-
+                (pubic hair, cervix:1.6), bad anatomy, multiple opening urethral
         02_Onsen:
             Relax:
                 Prompt:  |- #表情(smile等無)
@@ -129,9 +126,13 @@ MyWildCards:
                     BREAK
                     completely naked, nipples, completely erected nipples, navel, slim, slim legs, {holding small towel, |}
                     BREAK
-                    pussy, young pussy, naturally spread pussy, pussy juice, labia majora, labia minora, clitoral hood, clitoris, erect clitoris, urinary meatus, vagina, Intravaginal, cervix, perineum, anus, anus slit,
+                    表情
                     BREAK
-                    perspired, sweat, glistening, wet skin, {squatting, slightly knees together, leaning forward | sitting on ground, {right | left} knee up, leaning forward}, from {under pussy | front of pussy}, show off nipples, show off pussy,
+                    pussy, young pussy, naturally spread pussy, pussy juice, labia majora, labia minora, clitoral hood, clitoris, erect clitoris, opening urethral, vagina, {Intravaginal, cervix|}, perineum, anus, anus slit,
+                    BREAK
+                    (__MyWildCards/PP_Parts/Sweat/Prompt__:2.0),
+                    BREAK
+                    {squatting, slightly knees together, leaning forward | sitting on ground, {right | left} knee up, leaning forward}, from {under pussy | front of pussy}, show off nipples, show off pussy,
                     BREAK
                     {__MyWildCards/PP_Parts/FemaleEjaculation/Prompt__|},
             Pon:
@@ -140,7 +141,9 @@ MyWildCards:
                     BREAK
                     completely naked, nipples, completely erected nipples, navel, slim, slim legs, {holding small towel, |}
                     BREAK
-                    (pussy, young pussy, naturally spread pussy, pussy juice, labia majora, labia minora, clitoral hood, clitoris, erect clitoris, urinary meatus, vagina, anus, anus slit:1.5),
+                    表情
+                    BREAK
+                    (pussy, young pussy, naturally spread pussy, pussy juice, labia majora, labia minora, clitoral hood, clitoris, erect clitoris, urethral opening, vagina, anus, anus slit:1.5),
                     BREAK
                     __MyWildCards/99_Common/CameraAngles__, 
                     BREAK
@@ -150,15 +153,30 @@ MyWildCards:
                     BREAK
                     __MyWildCards/99_Common/Poses/Female/Lower__, __MyWildCards/99_Common/Poses/Female/Upper__ ,
                     BREAK
-                    perspired, sweat, glistening, wet skin, from {under pussy | front of pussy}, (show off nipples, show off pussy:1.5),
+                    (__MyWildCards/PP_Parts/Sweat/Prompt__:2.0), from {under pussy | front of pussy}, (show off nipples, show off pussy:1.5),
                     BREAK
                     {__MyWildCards/PP_Parts/FemaleEjaculation/Prompt__|},
             NegativePrompt:
                 pubic hair
             ADetailerPrompt:
-                (pussy, young pussy, spread pussy, pussy juice, labia majora, labia minora, puffy labia, clitoral hood, clitoris, erect clitoris, urinary meatus, vagina, anus, anus slit:2.0)
+                (pussy, young pussy, spread pussy, pussy juice, labia majora, labia minora, puffy labia, clitoral hood, clitoris, erect clitoris, urethral opening, vagina, anus, anus slit:2.0)
             ADetailerNegativePrompt:
-                (pubic hair, cervix:1.6), bad anatomy, multiple urinary meatus
+                (pubic hair, cervix:1.6), bad anatomy, multiple urethral opening
+            Back:
+                Prompt: |-
+                    smile,
+                    BREAK
+                    wrapped towel, 
+                    BREAK
+                    night, onsen, steam, vapor, nature, wind,
+                    BREAK
+                    (arching back, leaning forward:1.6), 
+                    BREAK
+                    (pussy, cleft of venus:1.6),
+                    BREAK
+                    (__MyWildCards/PP_Parts/Sweat/Prompt__:2.0),
+                    BREAK
+                    slightly from back, slightly from below, looking back, looking at viewer,
         03_KouyaShoumou:
             orig:
                 Prompt: |- #表情(smile等無)
@@ -166,15 +184,17 @@ MyWildCards:
                     BREAK
                     embarrassed, smile, happy,
                     BREAK
-                    completely naked, completely erected nipples, sneaker, socks, wet inner thighs, slim, slim legs,
+                    completely naked, completely erect nipples, sneaker, socks, wet inner thighs, slim, slim legs,
                     BREAK
                     __MyWildCards/99_Common/Skins/White__,
                     BREAK
-                    (pussy, young pussy, pussy juice, labia majora, labia minora, puffy labia, erected clitoris, urethral meatus, vagina, anus, anus slit:1.5),
+                    (__MyWildCards/PP_Parts/Pussy/YoungPussy/Prompt__:2.0),
                     BREAK
-                    (perspired, sweat, tired, wet skin, oily skin, very dirty skin, various color paint on skin:1.4), (slightly wound, abrasion, scratches, grazed skin, bruise, cuts:1.0),
+                    (__MyWildCards/PP_Parts/Sweat/Prompt__:2.0),
                     BREAK
-                    sitting on ground, leaning backward, bowlegged pose, knee up, relaxed, show off pussy, looking at viewer, from under crotch,            pon: 
+                    (tired very dirty skin, various color paint on skin:1.8), (slightly wound, abrasion, scratches, grazed skin, bruise, cuts:1.0),
+                    BREAK
+                    sitting on ground, leaning backward, bowlegged pose, knee up, relaxed, show off pussy, looking at viewer, from under crotch,
                     BREAK
                     {__MyWildCards/PP_Parts/FemaleEjaculation/Prompt__|},
             pon:
@@ -183,7 +203,7 @@ MyWildCards:
                     BREAK
                     completely naked, __MyWildCards/99_Common/Skins/White__, completely erected nipples, sneaker, socks, wet inner thighs, slim, slim legs,
                     BREAK
-                    (__MyWildCards/PP_Parts/Pussy/YoungPussy/Prompt__:1.5), show off pussy, show off nipples,
+                    (__MyWildCards/PP_Parts/Pussy/YoungPussy/Prompt__:2.0), show off pussy, show off nipples,
                     BREAK
                     __MyWildCards/99_Common/Expressions/Female__, 
                     __MyWildCards/99_Common/Expressions/Light__,
@@ -197,15 +217,17 @@ MyWildCards:
                 Prompt: |-
                     night, ruins, wilderness, desert, wasteland, heath, barren, wild land, sand, gravels, rocks, rock mountain, wind,
                     BREAK
-                    (ここに衣装情報, exploding 衣装, torn 衣装, socks, sneaker:1.5),
+                    (ここに衣装情報, exploding 衣装, torn 衣装, open bra, {no pantie, torn pantie around leg|}, socks, sneaker:1.5),
                     BREAK
                     __MyWildCards/99_Common/Skins/White__,
                     BREAK
                     (completely erected nipples, cleavage:2.0), wet inner thighs, slim, slim legs,
                     BREAK
-                    (__MyWildCards/PP_Parts/Pussy/YoungPussy/Prompt__:1.5), show off pussy, show off nipples,
+                    (__MyWildCards/PP_Parts/Pussy/YoungPussy/Prompt__:2.0), show off pussy, show off nipples,
                     BREAK
-                    (perspired, sweat, tired, wet skin, oily skin, very dirty skin, various color paint on skin:1.4), (slightly wound, abrasion, scratches, grazed skin, bruise, cuts:1.5),
+                    (__MyWildCards/PP_Parts/Sweat/Prompt__:2.0),
+                    BREAK
+                    (tired, very dirty skin, various color paint on skin:1.8), (slightly wound, abrasion, scratches, grazed skin, bruise, cuts:1.5),
                     BREAK
                     __MyWildCards/99_Common/Expressions/Female__, embarrassed, smile, happy,
                     BREAK
@@ -217,9 +239,9 @@ MyWildCards:
             NegativePrompt:
                 pubic hair
             ADetailerPrompt:
-                (pussy, young pussy, spread pussy, pussy juice, labia majora, labia minora, puffy labia, clitoral hood, clitoris, erect clitoris, urinary meatus, vagina, anus, anus slit:2.0)
+                (pussy, young pussy, spread pussy, pussy juice, labia majora, labia minora, puffy labia, clitoral hood, clitoris, erect clitoris, opening urethral, vagina, anus, anus slit:2.0)
             ADetailerNegativePrompt:
-                (pubic hair, cervix:1.6), bad anatomy, multiple urinary meatus
+                (pubic hair, cervix:1.6), bad anatomy, multiple opening urethral
             Poses:
                 Lower:
                     - kneeling
@@ -268,35 +290,28 @@ MyWildCards:
                     BREAK
                     perspired, sweat, slim legs, wet inner thighs, (squatting, slightly knees together:1.4), (from under crotch, dynamic angle:1.4), looking {at viewer | forward | afar},
                     BREAK
-                    no panties, (pussy,  spread pussy:1.8), (pussy juice, puffy pussy, labia majora, labia minora, puffy labia, clitoral hood, clitoris, erect clitoris, urinary meatus, vagina, anus, anus slit:1.5),
+                    no panties, (pussy,  spread pussy:1.8), (pussy juice, puffy pussy, labia majora, labia minora, puffy labia, clitoral hood, clitoris, erect clitoris, opening urethral, vagina, anus, anus slit:1.5),
                     BREAK
                     (bonfire near pussy, light up pussy:1.4),
                     BREAK
                     {__MyWildCards/PP_Parts/FemaleEjaculation/Prompt__|},
                     BREAK
                     (dutch angle:1.5),
-            Panties:
-                Prompt: |-
-                    outdoors,
-                    BREAK
-                    squatting, knees together feet apart, hands on own knees,
-                    BREAK
-                    panty peek, white panties, lace-trimmed panties,
-                    BREAK
-                    (dutch angle:1.5),
             Clothes:
                 Prompt: |-                    
+                    embarrassed, orgasm, ecstasy, trembling, ^^^^,
+                    BREAK
+                    uniform, socks, shoes,
+                    BREAK
                     (squatting:1.5), (slightly knees together:1.5), slightly feet apart, (leaning forward:1.5), hands on knees, 
                     BREAK
-                    no panties, bare legs, slim, slim legs, 
-                    BREAK
-                    embarrassed, orgasm, ecstasy, trembling,
+                    (no panties:1.5), bare legs, slim, slim legs,
                     BREAK
                     (__MyWildCards/PP_Parts/Pussy/YoungPussy/Prompt__:1.6),
                     BREAK
                     {__MyWildCards/PP_Parts/FemaleEjaculation/Prompt__|},
                     BREAK
-                    (dutch angle, from under crotch:2.0),
+                    __MyWildCards/PP_Parts/Sweat/Prompt__,
             PinHeel:
                 Prompt: |-
                     ({harem outfit | off-shoulder one-piece dress, exposed shoulders}, metallic gradient dress), (stiletto heels, pumps, thin sole:1.4),
@@ -307,7 +322,7 @@ MyWildCards:
                     BREAK
                     embarrassed, orgasm, ecstacy, trembling,
                     BREAK
-                    (pussy, slightly spread pussy, pussy juice, minor labia, clitoral hood, clitoris, erect clitoris, urethral meatus, vagina, anus, anus slit:1.6),
+                    (pussy, slightly spread pussy, pussy juice, minor labia, clitoral hood, clitoris, erect clitoris, opening urethral, vagina, anus, anus slit:1.6),
                     BREAK
                     {__MyWildCards/PP_Parts/FemaleEjaculation/Prompt__|},
                     BREAK
@@ -324,17 +339,21 @@ MyWildCards:
                     BREAK
                     perspired, sweat, slim legs, wet inner thighs, (from under crotch, dynamic angle:1.4), 
                     BREAK
-                    no panties, (pussy,  slightly spread pussy:1.6), (pussy juice, labia majora, labia minora, puffy labia, clitoral hood, clitoris, erect clitoris, urinary meatus, vagina, anus, anus slit:1.5)
+                    no panties, (pussy,  slightly spread pussy:1.6), (pussy juice, labia majora, labia minora, puffy labia, clitoral hood, clitoris, erect clitoris, opening urethral, vagina, anus, anus slit:1.5)
                     BREAK
                     {__MyWildCards/PP_Parts/FemaleEjaculation/Prompt__|},
                     BREAK
                     (dutch angle:1.5),
             NegativePrompt:
-                (pubic hair, object_insertion, object inserting in pussy, object with pussy, object near pussy, object sticking with pussy), bar censor
+                pubic hair, cervix, (object_insertion, object inserting in pussy, object with pussy, object near pussy, object sticking with pussy:3.0), bar censor,
             ADetailerPrompt:
-                (pussy, young pussy, spread pussy, puffy pussy, pussy juice, labia majora, labia minora, puffy labia, clitoral hood, clitoris, erect clitoris, urinary meatus, vagina, anus, anus slit:2.0)
+                (pussy, young pussy, spread pussy, pussy juice, labia majora, labia minora, clitoral hood, clitoris, erect clitoris, urethral meatus, vagina, anus, anus slit:2.0)
             ADetailerNegativePrompt:
-                (pubic hair, cervix:1.6), bad anatomy, multiple urinary meatus, object insertion
+                (pubic hair, cervix:1.6), bad anatomy, multiple opening urethral, object insertion
+            TestChu_ADetailedPrompt:
+                pussy, young pussy, beautiful pussy, labia majora, labia minora, (young pussy, spread pussy, spread labia, spread labia majora, spread labia minora, spread labia outside, :2.5), (pussy juice, clitoral hood, erect clitoris, urethral meatus, vagina:2.0), (puffy pussy, puffy labia minora, puffy labia majora:1.5), ({cervix|}:1.5),
+            TestChu_ADetailerNegativePrompt:
+                (pubic hair, cervix:2.0), (object, object_insertion, object inserting in pussy, object with pussy, object near pussy, object sticking with pussy:2.5),    
         05_EmphasizedBreasts:
             ChestHarness_Leather:
                 Prompt: |-
@@ -345,6 +364,21 @@ MyWildCards:
                     (white shirt:1.5),(chest harness:1.5), leather jacket, denim pants, (wedging harness:1.5),
                     BREAK
                     emphasize breasts, (covered erected nipples:1.5), upper body, close-up breasts, looking {at viewer | forward | afar},
+                    BREAK
+                    __MyWildCards/99_Common/Poses/Female/Lower__, __MyWildCards/99_Common/Poses/Female/Upper__, __MyWildCards/99_Common/Expressions/Female__,
+            ChestHarness_ToplessMountain:
+                Prompt: |-
+                    __MyWildCards/99_Common/CameraAngles__,
+                    BREAK
+                    sunshine, lens flare, nature, woods, deep forest, wild, mountain, wind,
+                    BREAK
+                    breasts, nipples, {parted breasts |}, (mountain back pack:1.8), (chest harness:1.8), (skindentation:1.8), {deep skin|}, denim pants,  {completely topless | {leather|} jacket, open jacket, long sleeves | collared shirt, long sleeves, (open shirt, unbuttoned shirt, untucked shirt:2.0)},
+                    BREAK
+                    {{sunglasses | {black | blue | white} {baseball | field} {cap | visor cap}}|},
+                    BREAK
+                    __MyWildCards/99_Common/Expressions/Female__, (smile, tired:1.5), (much perspired, oily skin, __MyWildCards/99_Common/Skins/White__:1.5), (heavy breathing:1.5), {walking stick, |}
+                    BREAK
+                    emphasize breasts, (erected nipples:1.8), (mammary glands:1.6), upper body, close-up breasts, looking {at viewer | forward | afar},  
                     BREAK
                     __MyWildCards/99_Common/Poses/Female/Lower__, __MyWildCards/99_Common/Poses/Female/Upper__, __MyWildCards/99_Common/Expressions/Female__,
             Hawaian_ShirtTied:
@@ -397,13 +431,17 @@ MyWildCards:
             NegativePrompt: |- #covered erected nipplesの値の8割くらい
                 (visible nipples:1.2)
         06_NudeBeauty:
-            PisqueShade_rain_Exp:
+            BisqueShade_rain_Exp:
                 Prompt:  |- #表情有(目が合った時、smile)
-                    (night, darkness, backlighting, lightning:1.8), (heavy rain, wet skin, haze, fog:2.5), nature,
+                    (night, darkness, nature, in woods, in deep forest, backlighting, heavy rain, haze, fog, lightning, light reflected on body, shade on body:2.2), (wet skin, oily skin, goosebumps:2.5), 
                     BREAK
-                    (completely naked:1.4), erect nipples, arms behind back, arched back, open chest,
+                    (completely naked, erect nipples:2.0), { contrapposto | arched back, open chest },{hands on own chest | hand on own arm | hand on own thigh | arms behind back |}
                     BREAK
-                    upper body, {slightly|} from below, quarterly from {right | left} side, {looking at viewer, smile | looking away, emotionless | dilated pupils, embarrassed, ecstasy, gasping for breath},
+                    {looking at viewer, smile | looking away, emotionless, {parted lips | } | empty eyes, embarrassed, ecstasy, gasping for breath},
+                    BREAK
+                    upper body, {{slightly|} from below|}, {0.8::quarterly from {0.5::right | 0.5::left} side | 0.2::straight on}, 
+                NegativePrompt: |-
+                    (pubic hair,cervix:1.6), (submerged body:2.0,
             FuckinCold_snow_Exp:
                 Prompt:  |- #表情有(目が合った時、smile)
                     (night, darkness, no lights:1.6), nature, (heavy snow, blizzard, heavy wind of snow:2.5), (pack of snow on body, pack of snow on breasts:2.0),
@@ -412,18 +450,35 @@ MyWildCards:
                     BREAK
                     completely erected nipples, arms behind back, arched back, open chest, leaning backward, contrapposto,
                     BREAK
-                    upper body, {slightly|} from below, quarterly from {right | left} side, {looking at viewer, smile | looking away, emotionless | dilated pupils, embarrassed, ecstasy, gasping for breath},
+                    {slightly|} from below, quarterly from {right | left} side, {looking at viewer, smile | looking away, emotionless | dilated pupils, embarrassed, ecstasy, gasping for breath},
             CityNeon_Exp:
                 Prompt: |-
-                    New York street corner, cityscape with many neon signs, on a rain-soaked road, night, neon light reflecting on the wet road, night, cinematic lighting, 
+                    {looking at viewer, smile | looking away, emotionless, {parted lips | } | empty eyes, embarrassed, ecstasy, gasping for breath},
                     BREAK
-                    teaming body, (completely naked:1.4), erect nipples, arms behind back, arched back, open chest, sweat, breath, 
+                    (completely naked, nipples, erect nipples, pussy, cleft of venus:2.0), 
                     BREAK
-                    (wet body, night, neon light reflecting on the wet body:4.0), floating hair,
+                    (out door, on pavement, New York street corner, skyscrapers, cityscape with many neon signs, on a rain-wet road, night, neon light reflecting on the wet road, night, cinematic lighting, wind:1.5), (iridescent light:2.0), (glowing:1.8), (congestion:1.4), (sea ​​of ​​light:1.4),(night, darkness, heavy rain, volumetric lighting, haze, fog:2.2),
                     BREAK
-                    {looking at viewer, smile | looking away, emotionless | dilated pupils, embarrassed, ecstasy, gasping for breath}, 
+                    { contrapposto | {slightly leaning forward,|} arched back, open chest }, {hands on own chest | hand on own arm | hand on own thigh   | arms behind back |},
                     BREAK
-                    (dutch angle:1.5), (upper body:1.5),
+                    (__MyWildCards/PP_Parts/Sweat/Prompt__:2.2),  (wet skin, oily skin, wet body, goosebumps:2.2), floating hair, (overlighting on body, neon light beam, lens flare:1.8), (shade on body:2.0),
+                    BREAK
+                    upper body, , quarterly from {right | left} side ,
+            NegativePrompt: |-
+                    (pubic hair,cervix:1.6), (submerged body:2.0),
+            NudistBeach:
+                Prompt1: |-
+                    outdoors, sky, day, cloud, wind, water, horizon, hibiscus, beach umbrella, beach chair, lounge chair, ocean, chair, umbrella, beach, cloudy sky, white border, sand, 
+                    BREAK
+                    lying, looking at viewer, smile, {open mouth, :d|}, navel, collarbone, flower, on back, arm up, bracelet, cup, breasts apart, drinking glass, puffy nipples, drinking straw, drink, arched back, shade,  tropical drink, cocktail, 
+                    BREAK
+                    completely nude, nude, nudist, nipples, pussy, cleft of venus, {clitoral hood |}, (pale skin:1.5),
+                    BREAK
+                    __MyWildCards/PP_Parts/Sweat/Prompt__,
+                Prompt2: |-
+                    looking at viewer, smile, open mouth, large breasts, navel,nipples, collarbone,flower, :d, outdoors, nude, lying, sky, day,cloud, on back, water, arm up, bracelet, cup, completely nude, fingernails, ocean, chair, umbrella, beach, cloudy sky, white border, breasts apart, drinking glass, puffy nipples, drinking straw,sand, drink, horizon, arched back, shade, hibiscus, beach umbrella, beach chair, lounge chair, tropical drink, cocktail, nudist,
+                NegativePrompt: |-
+                    (pubic hair,cervix:1.6), 
         07_WindLiftSkirt:
             SkirtTug_BackPanties: 
                 Prompt: |-
@@ -445,21 +500,7 @@ MyWildCards:
                     (no panties, pussyshot, pussy:1.5),
                     BREAK
                     cowboy shot, from below
-        08_OpenHood: 
-            Prompt: |- #表情(smile等無)
-                __MyWildCards/99_Common/CameraAngles__, poolside, nature, sunshine,  lens flare,
-                BREAK
-                looking {at viewer | forward | afar}, 
-                BREAK
-                side-tie bikini bottom, (bikini bottom only:1.4), no bikini top, no bikini top string, white hoodie, (arms through hoodie:1.4), (shoulders through hoodie:1.4), hood down,
-                BREAK
-                topless, open hoodie, breasts out, nipples, erect nipples, collarbone,
-                BREAK
-                __MyWildCards/99_Common/Poses/Female/Lower__, __MyWildCards/99_Common/Poses/Female/Upper__
-            NegativePrompt: |-
-                (bikini top, bikini top string:1.2)
-
-        09_ExplodingClothes:
+        08_ExplodingClothes:
             Auto:
                 Prompt: |-
                     ここに服装, 
@@ -505,7 +546,7 @@ MyWildCards:
                 - light frown
                 - embarassed
                 - panicking
-        10_Burusera:
+        09_Burusera:
             Burusera:
                 Prompt: |-
                     __MyWildCards/99_Common/CameraAngles__,
@@ -548,16 +589,14 @@ MyWildCards:
             - thumbs lightly tucked under the back hem of gym bloomers
             - subtle gesture of adjusting wedged bloomers with one hand
             - adjusting gym bloomers
-
-        11_ ProjectileLactation: 
+        10_ProjectileLactation: 
             Prompt: |-
                 embarrassed, smile, parted lips,
                 BREAK
                 (arched back:1.5), breasts, grab breasts, (projectile lactation:1.5), 
                 BREAK
                 (dutch angle:1.5), from below, upper body,
-
-        12_PoolShiri:
+        11_PoolShiri:
             Prompt:  |-
                 outdoors, pool, day,
                 BREAK
@@ -569,19 +608,35 @@ MyWildCards:
                 on innertube,
                 BREAK
                 looking at viewer, from behind,
-        
-        13_MetalicBikini:
+        12_MetalicBikini:
             Prompt: |-
                 metallic bikini,{gold bikini | silver bikini }, o-ring bikini, o-ring bikini top, multi-strapped bikini,
                 BREAK
                 underboob,pool,taut clothes,(see-through_swimsuit:0.9),(cameltoe:0.6),(covered erected nipples:1.4),(dynamic pose,cinematic angle)
-
-        14_CavemanBack:
-            Prompt: |-
+        13_Caveman:
+            Prompt_back_pussy: |-
                 dark, cave, wilderness, 
                 BREAK
-                (all fours, from back, caveman fashion, caveman dress, gray dress, no pantie, pussy:1.5), open mouth, (face:2.0), looking afar,
-        15_HadakaOverAll: 
+                (all fours, from back, caveman fashion, caveman dress, {brown | gray | green} dress, no pantie, pussy:1.5), 
+                BREAK
+                (face:2.0), {|open mouth,| parted lips, } {looking afar | searching something},
+                BREAK
+                (pussy, puffy pussy, young pussy, {spread pussy,|} pussy juice, labia majora, labia minora, puffy labia, erected clitoris, urethral opening, vagina, anus, anus slit:1.6),
+            Prompt_back_cleftofvenus: |-
+                dark, cave, wilderness, 
+                BREAK
+                (all fours, from back, caveman fashion, caveman dress, {brown | gray | green} dress, no pantie, pussy, cleft of venus:1.5), 
+                BREAK
+                (face:2.0), {|open mouth,| parted lips, } {looking afar | searching something},
+            Prompt_under_cleftofvenus: |-
+                dark, cave, wilderness, 
+                BREAK
+                (caveman fashion, caveman dress, {legs apart | contrapasso}, {brown | gray | green} dress, no pantie, pussy, cleft of venus, anus, anus slit:1.5), 
+                BREAK
+                standing, (from back, from under crotch, crotch focus, crotch close-up:2.0), looking back,   
+            NegativePrompt: |- #すぐ日焼する
+                (pubic hair,cervix:1.6), tan skin
+        14_HadakaOverAll: 
             Prompt: |-
                 outdoors, day, blue sky,  cloud, sky, flower, solo,
                 BREAK
@@ -589,121 +644,211 @@ MyWildCards:
                 bare shoulders, hair between eyes, steaming body, no bra,cleavage, :d, overall shorts, areolae slip, nipples,
                 BREAK
                 cowboy shot,from side, looking at viewer
-               
-        TT_Test_chu:
-            PopButton: |-
-                upper body, shirt, wardrobe malfunction, motion lines, bra peek, blush, flying button, popped button,
-            MiseYari: |-
-                seductive, aroused, blush, heavy breathing,
-                1boy, standing boy, veiny penis, precum, from side, imminent fellatio,
-                shouji, sound effects, spoken heart, penis insertion bubble, 
-            WinterSportsBikini: |-
-                winter, snow, ski slope, blue sky,
-                BREAK
-                white down jacket, fur-trimmed jacket, hooded jacket, hood down, bikini, open jacket, unzipped, center opening, hand on own cloth, holding snowboard,
-                BREAK
-                heavy breathing, sweat,
-                BREAK
-                from below, cowboy shot,
-            WaterSlider: |-
-                daytime, water slide, (water splash, water drops:1.5),
-                BREAK
-                breasts, blush, collarbone, nipples, armpits, swimsuit, teeth, bikini, breasts out, bouncing breasts, strap gap, bikini top lift, kneepits, 
-                BREAK
-                (motion blur, motion lines:1.3), sitting, arms up, head tilt, bent knees, knees up high, dynamic pose, cowboy shot, from front, looking at viewer,
 
-            NatureBack: |-
-                nature, on one's stomach, smile, school uniform, round buttocks, slim, slim legs, show off pussy, looking at viewer,
-                BREAK
-                pussy, minor labia, clitoral hood, clitoris, urethral meatus, vagina,
-            Saimin_in_Winter: |-
-                outdoor, night, winter,
-                BREAK
-                school uniform, scarf, jacket, school uniform, white shirt,shirt, jacket, long sleeves, plaid, shirt lift, no bra, no panties, 
-                BREAK
-                breasts, pussy, nipples, navel, blush, sweat, ass visible through thighs,from below, looking at viewer,  clothes lift, stomach, open clothes, v, breath, trembling, clothes pull, (empty eyes, w, @_@:2.0), looking down, open jacket, cowboy shot, nose blush, lifted by self, standing, thighs, heavy breathing
+        PH_POVHands:
+            Squat_SpreadingPussy:
+                Prompt: |-
+                    outdoor, nature, sunshine, lens flare,
+                    BREAK
+                    (squatting, squatting on {table | wood | bench | rock | mound}:2.0), (slightly knees together:1.5), slightly feet apart, (leaning forward:1.5), (hands on knees:2.0), 
+                    BREAK
+                    (no panties:1.5), bare legs, slim, slim legs, socks, shoes,
+                    BREAK
+                    (smile, {open mouth|}:1.5), embarrassed, orgasm, ecstasy, trembling,
+                    BREAK
+                    (__MyWildCards/PP_Parts/Pussy/YoungPussy/Prompt__:2.0), (POV's hands, POV's hands spreading pussy, {POV's index fingers spreading pussy|}:2.0),
+                    BREAK
+                    {__MyWildCards/PP_Parts/FemaleEjaculation/Prompt__|},
+                    BREAK
+                    (POV, dutch angle, from under crotch:2.0),
+            GrabbingBreasts: #乳首の上から鷲掴みしたいとき
+                Prompt: |-
+                    school uniform, open shirt, upper body, 
+                    BREAK
+                    (dutch angle, slightly from below:2.0), (embarrassed, wincing, blush, {parted lips|}, looking down, downcast eyes, head tilted down, chin tilted down :2.0),
+                    BREAK
+                    (POV's hands,  POV's hands grabbing breasts, POV's hands covering nipples, areola slip:2.0),
+                NegativePrompt: |-
+                    (nipples:2.0)
 
-            UndoneBra: |-
-                school uniform, open shirt, upper body, 
-                BREAK
-                undone bra by both hands, (collarbone, nipples:1.6),
-                BREAK
-                (dutch angle:1.5), looking at viewer
-            Beach_no_Yuwaku: |-
-                bikini, sitting, stretching, knee up, arched back, arm support, pulling own clothes, (strap pull), swimsuit pull, tilted head, looking at viewer, one eye closed, grin,
-                BREAK
-                (nipple peek, erected nipple:1.5),
-                BREAK
-                crowd, beach, towel, parasol, dynamic angle,
-            NudistBeach: |-
-                outdoors, sky, day, cloud, water, horizon, hibiscus, beach umbrella, beach chair, lounge chair, ocean, chair, umbrella, beach, cloudy sky, white border, sand, 
-                BREAK
-                lying, looking at viewer, smile, open mouth, navel, collarbone, flower, :d, on back, arm up, bracelet, cup, breasts apart, drinking glass, puffy nipples, drinking straw, drink, arched back, shade,  tropical drink, cocktail, 
-                BREAK
-                completely nude,nude, nudist, nipples, pussy, cleft of venus
-            NudistBeach2: |-
-                looking at viewer, smile, open mouth, large breasts, navel,nipples, collarbone,flower, :d, outdoors, nude, lying, sky, day,cloud, on back, water, arm up, bracelet, cup, completely nude, fingernails, ocean, chair, umbrella, beach, cloudy sky, white border, breasts apart, drinking glass, puffy nipples, drinking straw,sand, drink, horizon, arched back, shade, hibiscus, beach umbrella, beach chair, lounge chair, tropical drink, cocktail, nudist,
-            OuchiPool: |-
-                outdoors,summer,splashing water,Plastic Duck,house,from above,
-                BREAK
-                smile,looking at viewer, torogao,holding a hose,completely nude,sweat,wet hair,wet,wading pool,sitting,in water,partially submerged,reflective water,wariza,upper body,
-            HadakaHoushin: |-
-                smile, happy,
-                BREAK
-                pillow, bed with white sheets,
-                BREAK
-                (perspired, sweat, vapor, heavy breath:1.5), 
-                BREAK
-                relaxed, tired, looking afar, on back, topless, nipples, (relaxed, spread arms, outstretched legs, legs aparts:1.3), full body, {panties | no panties},
-            JinkiKatame:
-                generic: |-
-                    completely naked, tears, tilt head, 
+        CV_CleftOfVenus:
+            CrossedLegs_Exp: #表情有(目が合った時、smile)
+                Prompt: |-
+                    class room, lens flare,
+                    BREAK
+                    (school uniform, skirt, socks, no pantie:2.0), (sitting, slim legs, crossed legs, legs focus, legs close-up:1.8), (pussy, cleft of venus:2.2),
+                    BREAK
+                    {looking at viewer, smile, {open mouth |}, {slightly grin |} | looking away, emotionless, {parted lips | } | looking away, empty eyes, embarrassed, ecstasy, gasping for breath}
+                    BREAK
+                    (slightly from below, from under crotch:1.5), (dutch angle:1.8),
+            Lying_back: 
+                Prompt: |-
+                    indoor, on bed, 
+                    BREAK
+                    (shirt, no pantie, pussy, cleft of venus, anus, anus slit:1.5), 
+                    BREAK
+                    (on stomach, slim leg, slightly legs apart, {leg bending |}:2.0), (from back, dutch angle:2.0), looking back,
+        PT_Panties:
+            Trefoil: #表情なし
+                Prompt: |-
+                    表情
+                    BREAK
+                    (skirt, pantie, trefoil, panties' seams:2.0), kneepits, bare legs, slim, slim legs, 
+                    BREAK
+                    (dutch angle, from below, from back, from under crotch:2.0), looking at viewer,
+            onChair: #表情なし
+                Prompt: |-
+                    表情
+                    BREAK
+                    (sitting on chair, skirt, pantie, panties' seams:2.0), kneepits, bare legs, slim, slim legs, open legs,
+                    BREAK
+                    (dutch angle, from below, from back, from under crotch:2.0), looking at viewer,
+            Squat:
+                Prompt: |- #表情なし
+                    表情
+                    BREAK
+                    outdoor, nature, sunshine, lens flare,  socks, sneaker, {parted lips |}, 
+                    BREAK
+                    (squatting, leaning forward:2.0), knees together feet apart, hands on own knees, (perspired:1.6),
+                    BREAK
+                    (skirt, white pantie, panties' seams, cameltoe, covered cleft of venus, covered erect clitoris:2.0)
+                    BREAK
+                    (dutch angle, from under crotch:2.0), {looking away | looking at viewer}, bare legs, slim, slim legs, open legs,
+
+            Shirimochi:
+                Prompt: |-
+                    outdoor, nature, sunshine, lens flare, 
+                    BREAK
+                    (blown away, sitting on ground, falling down, arm support, socks, sneaker:1.6), 
+                    BREAK
+                    (skirt, white pantie, panties' seams, cameltoe, covered cleft of venus, covered erect clitoris:2.0), bare legs, slim, slim legs, open legs,
+                    BREAK
+                    (wincing, {blush, parted lips, flying sweatdrops|}:2.0), (perspired, sweat droplets:2.0), ({0.2::single closed eye|0.8::}:1.5), 
+                    BREAK
+                    (dutch angle, from near crotch:2.0), {looking away | looking afar}
+            FromBack: 
+                Prompt1: |-
+                    from below, from behind, bent over,
+                    pantie, white pantie, panty shot, wind lift, skirt lift,
+                    BREAK
+                    embarrassed, smile,
+                    BREAK
+                    looking back, looking at viewer,
+                Prompt2: |-
+                    Indoors, classroom, desk, chair, window,
+                    BREAK
+                    looking at viewer, blush, ^^^, surprised, long sleeves, open mouth, ribbon, jacket, full body, school uniform, underwear, white panties, ass, white socks, miniskirt, looking back, from behind, side-tie panties, thong, cameltoe, partially visible vulva, partially visible puckered anus, wedgie, kneehighs, brown shoes, pantyshot, loafers, outline, all fours, 
+            SleepHizatame:
+                Prompt: |-
+                    school uniform, underwear, sleeping, panties, solo, couch, breasts, closed eyes, open mouth, blush, pillow, collarbone, white panties, zzz,feet, skirt, on couch, toes, long sleeves, drooling, serafuku, on back, lying, knee up, foot out of frame, pantyshot, winter uniform, sailor collar, shirt, legs, leg up, white socks,
+            
+        OP_Oppaies:
+            AseIppaiKaichatta:
+                Prompt: |-
+                    表情(仮) smile, {open mouth|}, flustered, ^^^,                
+                    BREAK
+                    breasts, nipples, navel, midriff, stomach,
+                    BREAK
+                    {blue | black} buruma, shirt, white shirt, short sleeves,
+                    BREAK
+                    (__MyWildCards/PP_Parts/Sweat/Prompt__:2.0),
+                    BREAK
+                    outdoor, nature, sunshine, lens flare, 
+                    BREAK
+                    solo, standing, (wiping sweat, shirt lift, clothes lift, lifted by self, hand on own hip:2.0),
+                    BREAK
+                    cowboy shot, looking at viewer,
+            OpenHoodie: 
+                Prompt: |- #表情(smile等無)
+                    __MyWildCards/99_Common/CameraAngles__, poolside, nature, sunshine,  lens flare,
+                    BREAK
+                    looking {at viewer | forward | afar}, 
+                    BREAK
+                    side-tie bikini bottom, (bikini bottom only:1.4), no bikini top, no bikini top string, white hoodie, (arms through hoodie:1.4), (shoulders through hoodie:1.4), hood down,
+                    BREAK
+                    topless, open hoodie, breasts out, nipples, erect nipples, collarbone,
+                    BREAK
+                    __MyWildCards/99_Common/Poses/Female/Lower__, __MyWildCards/99_Common/Poses/Female/Upper__
+                NegativePrompt: |-
+                    (bikini top, bikini top string:1.2)
+            CloseUp_veins: #未完成
+                Prompt: |-
+                    completely nude, naked breasts, medium breasts, (breasts close-up, breasts focus, head out of frame, navel out of frame:2.5), nipples, (blue veins, veiny:2.0), straight on,
+            OppaiGlass:
+                Prompt: |-
+                    (night, snow, snowing:2.0), 
+                    BREAK
+                    completely nude, nipples, completely naked, (shivering, trembling, wet skin, oily skin, pale skin, pale face, blanch, heavy breath, snow on body:2.0),
                     BREAK 
-                    motion_lines, 
+                    (glass wall, against glass, breast press, breasts on glass, cheek on glass, hands on glass, blurry, halation:2.0), 
                     BREAK
-                    restrained,immobilization,sex machine,spread legs,spread arms
-                honkaku: |-
-                    motion_lines, 
+                    (standing outdoors:2.0), looking inside, from living room, from inside,
+            UndoneBra:
+                Prompt1: |- #伏目
+                    school uniform, open shirt, upper body, 
                     BREAK
-                    completely naked, 
+                    (undone bra by both hands:2.0), (collarbone, nipples, erect nipples:2.0),
                     BREAK
-                    stationary restraints, (restrained horizontally), (split, spread legs), machine sex, outstretched arms, limbs inside machine, vaginal object insertion, black dildo, piston, straight on,
-            OppaiGlass: |-
-                completely naked,
-                BREAK 
-                breath, indoors, living room, snow, snowing, looking away, looking outside, against glass, completely nude, nipples, breast press, breasts on glass, cheek on glass, blurry,
-            Hoodie_Shiri: |-
-                ass,hooded_jacket,hands in pocket,looking back,:p
-            Sex_AnusCheck: |-
-                1boy,solo focus, vaginal, reverse cowgirl position, girl on top, squatting,(spreading_another's_anus:1.2), 
-                BREAK
-                looking back,surprised,open mouth,blush,sweat,pussy juice trail,wide-eyed,floating hair
-            Sex_LegUp: |-
-                (completely naked:2.0),
-                BREAK
-                torogao, heavy breathing, bouncing breasts,
-                1boy, faceless male, clothed female nude male, male pubic hair, vaginal, deep penetration,
-                on bed, scissoring, leg lift
-            CarryTrash: |-
-                breasts, bent over, bare shoulders, :d, hanging breasts, sleeveless, trash bag, cleavage, outdoors, open mouth, smile, tank top, crocs, leaning forward, solo focus, standing, green footwear, collarbone, 
-                BREAK
-                blurry background, bag, blurry, holding, day, grey tank top, bare legs, sack, full body, thighs, nipple slip, from side
-            SpringDay: |-
-                casual, miniskirt, sleeping, nipple slip, sitting on bench, park, from above, spring \(season\), flower field, blurry,
-            ManyMaleHands: |-
-                complete naked, nipples, pussy,
-                BREAK
-                scared, embarrassed, v arms, twisting body, 
-                BREAK
-                (surround at many hands:1.5), ghost hands, light blue hands, hold arm, hold leg, hold hand, breast grab, hold waist, hold ankle, hold shoulder,
-            Sex:
-                DaishukiHold: |- # 1boy必要
+                    (dutch angle:2.0), embarrassed, blush, {parted lips|}, (looking down, downcast eyes, head tilted down, chin tilted down :2.0)
+                Prompt2: |- #明るい
+                    school uniform, open shirt, upper body, 
+                    BREAK
+                    (undone bra by both hands:2.0), (collarbone, medium breasts, nipples, erect nipples:2.0),
+                    BREAK
+                    dutch angle:2.0), (smile, {parted lips|}, arched back, open chest, looking at viewer:2.0), slightly from below, {(one eye closed:2.0)|},
+
+        SX_Sex:
+            BackStraddle_AnusCheck:
+                Prompt: |-
+                    completely naked, no shoes, white socks,
+                    BREAK
+                    surprised, open mouth, embarrassed, blush,  floating hair, wide-eyed, ^^^^,
+                    BREAK
+                    1boy,solo focus, POV, vaginal, reverse cowgirl position, girl on top, squatting, (vaginal penis, spreading girl's anus by POV hands, perineum:1.6), 
+                    BREAK
+                    looking back, __MyWildCards/PP_Parts/Sweat/Prompt__, pussy juice trail,
+                NegativePrompt: |- #入れないと会陰がおかしい
+                    (pubic hair, cervix:1.6),
+            Fulnelson_onsen:
+                Prompt: |-
+                    orgasm, embarrassed, blush, 
+                    BREAK
+                    completely naked,
+                    BREAK
+                    onsen, nature, steam, rock, night, moon, night sky, partially submerged,
+                    BREAK
+                    1boy, faceless male, fat man, ugly man, male grin, huge penis, full nelson, 
+                    BREAK
+                    spread legs, pussy, folded, head tilt, pussy juice, (penis insertion in pussy:1.5), motion lines,
+                    BREAK 
+                    __MyWildCards/PP_Parts/Sweat/Prompt__,
+                    BREAK
+                    from below
+            OtokoChakui_TaimenZai:
+                Prompt: |-
+                    (completely naked girl, hug, breast press,leg lock:1.5), naughty face girl,
+                    BREAK
+                    (orgasm girl, trembling girl, heavy breathing girl:1.5), smile,
+                    BREAK
+                    1boy,(faceless boy, clothed boy, sitting boy, white shirt boy:1.5), implied sex,implied ejaculation,
+                    BREAK
+                    (dutch angle:1.5),
+            LegUp:
+                Prompt: |-
+                    (completely naked:2.0),
+                    BREAK
+                    torogao, heavy breathing, bouncing breasts,
+                    1boy, faceless male, clothed female nude male, male pubic hair, vaginal, deep penetration,
+                    on bed, scissoring, leg lift
+            DaishukiHold: 
+                Prompt: |- #1boy必要
                     completely naked girl, hug, naughty face, breast press, leg lock,
                     BREAK
                     orgasm, trembling, heavy breathing, happy,
                     BREAK
                     implied sex, clothed boy, sitting, implied ejaculation
-                Back: |-
+            Back: 
+                Prompt: |-
                     completely naked girl, embarrassed girl, torogao,
                     BREAK
                     clothed boy,
@@ -711,150 +856,4 @@ MyWildCards:
                     implied sex, standing, sex from behind, 
                     BREAK
                     grabbing another's breast, deep skin, bouncing breasts, unaligned breasts,
-            MtuVirus:
-                Contrapposto_fromBelow: |-
-                    complete naked, nipples, pussy,
-                    BREAK
-                    mtu virus, contrapposto, straight-on,
-                    BREAK
-                    multiple angles, zoom layer from below, crotch_focus from below
-            VenusPose: |-
-                white elbow gloves, white background, flourish background,
-                topless female, nipples, groin, low leg, see-through sarong, long skirt,
-                walking, facing to the side, looking afar, expressionless, hands on own hips
-            AseIppaiKaichatta: |-
-                nipples, shorts, solo, sweat, navel, shirt, white shirt, clothes lift, blue shorts, breasts, lifted by self, short sleeves, cowboy shot, shirt lift, dolphin shorts, midriff, wiping sweat, hand on own hip, short shorts, standing, stomach, gym shorts, very sweaty, flustered,
-            Haritsuke: |-
-                completely naked,
-                BREAK
-                closed mouth, embarrassed, skindentation, outstretched arms, spread arms, bound arms, bound legs, rope, crucifixion, rope, looking afar,
-                BREAK
-                from below,
-            Shokushu_kousoku: |-
-                completely naked,
-                BREAK
-                spread arms, legs apart,
-                blush, sweat, scared,
-                (in tentacles pit, dripping mucus),
-                from below,
-            SelfMuneChira_sports: |-
-                breasts,nipples, solo, sports bra, bike shorts, sitting, sweat,navel, looking at viewer, smile, open mouth, clothes pull,collarbone, arm support, 
-                BREAK
-                pulled by self, :d, flashing, bare shoulders, cleavage, midriff, steaming body, one breast out, shirt pull, shiny skin, from above, blush, shorts,nipple slip, sports bra lift, upper teeth only,indoors, stomach, heavy breathing, breath, steam, looking up, cowboy shot, bench
-            KimonoKikuzushi: |-
-                open kimono, bare shoulders,
-                BREAK
-                asa no ha patterned background, gradient background, falling pink petals,
-                BREAK
-                from above, 1girl, sitting, invisible chair, facing to the side, smile, arm support, upper body, close-up,
-            Chaps_riding: |- #股の空いたズボンをchapsと言うらしい
-                choker,micro bikini,open jacket,belt,chaps,cowboy boots,holster,cowboy hat,horseback riding
-            PileDriverPosition: |-
-                piledriver position, lying on back with legs spread wide and raised in the air, head on the floor, lower body directly above face, inverted body,
-                BREAK
-                pussy
-            SpreadedBar: |-
-                (pussy:1.5), all fours, lying, (spreader bar:1.5), arms behind back,
-                BREAK
-                buttock up, (looking at viewer:1.5), 
-                BREAK
-                (dutch angle:1.5), from back
-            Running_hanra: |-
-                outdoor, nature, on road, 
-                BREAK
-                naked race bib,sneakers,pussy, running
-            RiderSuits: |-
-                outdoor, nature, on road, 
-                BREAK
-                from side,open bikesuit,cleavage,navel,sweat,steaming body,leaning forward,looking at viewer,holding unworn helmet,motorcycle,
-            AdjustingSocks: |-
-                in school,
-                BREAK
-                standing on one leg,knee up,hands on sock,adjusting sock
-            IsuGyakuMatagari: |-
-                head rest, casual, miniskirt, panties, sitting backwards, spread legs, desk, chalkboard, classroom, blurry
-            TapiokaChallenge: |-
-                uniform, bubble tea challenge, object on breast, drinking straw in mouth, disposable cup, drinking,
-            FullNelson_onsenTowel: |-
-                onsen, nature, steam, rock, night, moon, night sky, partially submerged, naked towel, 
-                BREAK
-                1boy, faceless male, fat man, ugly man, male grin, huge penis, full nelson, 
-                BREAK
-                spread legs, pussy, folded, pussy juice, (penis insertion in pussy:1.5), motion lines, 
-                BREAK
-                orgasm, embarrassed, blush, head tilt, looking to the side, sideways glance, from below
-            KyoushituDeService: |-
-                breasts, erect nipples, small areola, covered nipples, skin dentation, cameltoe, looking at viewer, blush, skirt around one leg, holding, navel, ribbon, cleavage, sitting, school uniform, see-through underwear, side-tie panties, chantilly lace panties, spread legs, chantilly lace bra, clothes lift, chair, shirt lift, undressing, sweater vest, black panties, black bra, black thighhighs, lace-trimmed legwear, classroom,
-                BREAK
-                2boys, male school uniform, erection under clothes, holding smartphone, standing, faceless male, head_out_of_frame,
-            RacingQueen: |-
-                car,solo,motor vehicle, breasts, smile,,navel, race queen,lying, sports car,midriff, crop top, stomach, on side, grin, bare shoulders, skirt,thighs, shorts, belt, feet out of frame, bare legs, cleavage, white shorts, bare arms, sleeveless, on vehicle, shirt, miniskirt, white skirt, cleavage cutout, legs, clothing cutout, sleeveless shirt, green bow, parted lips, white shirt, white belt, halterneck, blush, vehicle focus, racecar, short shorts,wet,nipples,covered nipples, race track,
-                BREAK
-                looking at viewer
-            Pantie_fromBack: |-
-                from below, from behind, bent over,
-                pantie, white pantie, panty shot, wind lift, skirt lift,
-                BREAK
-                embarrassed, smile,
-                BREAK
-                looking back, looking at viewer,
-            Pantie_fromBack2: |-
-                Indoors, classroom, desk, chair, window,
-                BREAK
-                looking at viewer, blush, ^^^, surprised, long sleeves, open mouth, ribbon, jacket, full body, school uniform, underwear, white panties, ass, white socks, miniskirt, looking back, from behind, side-tie panties, thong, cameltoe, partially visible vulva, partially visible puckered anus, wedgie, kneehighs, brown shoes, pantyshot, loafers, outline, all fours, 
-            Pantie_sleepHizatame: |-
-                school uniform, underwear, sleeping, panties, solo, couch, breasts, closed eyes, open mouth, blush, pillow, collarbone, white panties, zzz,feet, skirt, on couch, toes, long sleeves, drooling, serafuku, on back, lying, knee up, foot out of frame, pantyshot, winter uniform, sailor collar, shirt, legs, leg up, white socks,
-
-            UfuunPose: |-
-                completely naked, arms behind head, arched back, wariza,
-                BREAK
-                embarrassed, smile,
-                BREAK
-                (dutch angle:1.5),
-            MaicchingPose: |-
-                embarrassed, smile, happy
-                BREAK
-                from back, looking back, standing on one leg, arms crossed, high heels,(foot up to back:2.0),
-            Cleavage_uwame: |-
-                blurry background, on bed,
-                BREAK
-                smile, blush, open mouth,
-                BREAK
-                breasts, cleavage, sitting, collarbone, upper teeth only,
-                BREAK
-                shirt, underwear, short sleeves, thighs, teeth, sweat, shorts, sweatdrop, blurry, bra, short shorts,  blue shirt, t-shirt, blue shorts, between legs, hand between legs, blue bra, (head out of frame, eyes out of frame:1.2), downblouse, aqua shirt, bra peek, (areola peek:1.2),
-            Cleavage_nanameback: |-
-                breasts, blush, open mouth, cleavage, bare shoulders, back, upper body, flower, hair ribbon, white dress, from behind, off shoulder, from side, white flower, from above, down blouse, blue sky, day, flower garden,
-            Cleavage_kigae: |-
-                breasts, underwear, bra, solo, panties, pink bra, locker, pink panties, locker room, navel, cleavage, underwear only, undressing, collarbone, short hair, indoors, bow bra, closed mouth, leaning forward, cowboy shot, bow panties, arms behind back, standing, strap slip, dressing, blurry,
-
-            Porori_bunny: |-
-                black playboy bunny,frilled skirt,fake rabbit ears,white detached collar,wrist cuffs,
-                BREAK
-                (bouncing breasts),unaligned breasts,(motion blur),breasts out,nipple,surprised,blush,undressing,looking down,(!?),^^^,
-                BREAK
-                ((holding cocktail shaker)),((shaking)),hands up,
-                BREAK
-                bar (place), indoors,upper body,
-            Inmon_sounyu: |-
-                completely nude,squatting cowgirl position,(imminent vaginal),((glowing pubic tattoo)),pussy,arms behind head, armpits,knees apart,
-                (angry),(blush),embarrassed, open mouth,body blush,sweat,glaring,(tears),looking down,twitching,
-                pov,big penis, penis insertion, from below
-            Buruma_nature: |-
-                outdoor, nature,
-                T-shirt, navy buruma, highleg jersy buruma,
-                BREAK
-                __MyWildCards/99_Common/Poses/Female/Lower__, __MyWildCards/99_Common/Poses/Female/Upper__,
-                BREAK
-                (dutch angle:1.5),
-            AgedDown_bukabukaShirts:
-                (aged down:1.5),
-                oversized shirt, naked shirt, center opening, bare shoulders, sleeves past fingers,
-                BREAK
-                looking at viewer, 
-            Submerged_afloat: |-
-                only water, (deep water:4.0),
-                BREAK
-                completely naked, pussy, relaxed, (afloat on back, head submerged:2.0) ,(T-Pose, stretch legs, thighs submerged:1.2), (half submerged, water level at breasts side, water level at face:4.0), (afloat:1.5), nipples, high angle, looking up,
-
-
+        
